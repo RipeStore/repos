@@ -39,6 +39,14 @@
       },
       "versions": [
         {
+          "version": "0.24.2",
+          "buildVersion": "d9ef102",
+          "date": "2026-12-06T05:18:17Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connected.\r\n- Fixed an issue where the app would freeze when switching to JIT-less mode after a JIT enablement error on TXM-capable devices.\r\n- Fixed an issue where background audio keepalive would not start on TXM-capable devices.\r\n- Fixed occasional crashes caused by UIKit auto layout being triggered off the main thread during Gecko's compositor commits.\r\n- Fixed an issue where the GPU process would repeatedly crash when opening websites with WebGL contents on iOS 13 and 14.\r\n- Fixed an issue where server-side redirects to custom URL schemes would show the \"Unknown Protocol\" error page.\r\n- Made several UI fixes and improvements.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_1_RELEASE) (released Dec 2, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
+          "size": 115436884
+        },
+        {
           "version": "0.23.3",
           "buildVersion": "337bc70",
           "date": "2026-11-29T10:35:01Z",
@@ -269,14 +277,6 @@
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.2.0...0.3.0\r\n\r\n### New Features\r\n- Added Firefox add-ons support. To install an add-on, go to **Settings → Add-ons → Discover Add-ons**, then visit an add-on page and tap **Add to Firefox**.\r\n- Redesigned the address bar. There is now a new menu button on the left for quick access to features like Add-ons, and a reload/stop button on the right. A keyboard dismiss button is also added for the top address bar.\r\n- Added a new Request Desktop/Mobile Website feature, accessible from the address bar menu.\r\n- Websites will now display in desktop mode on iPads by default.\r\n- Added video fullscreen mode support.\r\n- Added support for JavaScript alert(), prompt(), and confirm() popups.\r\n- Added support for CJK IME text input.\r\n\r\n### Bug Fixes\r\n- Fixed an issue where the keyboard would retract on numerical OTP input fields.\r\n- Fixed an issue where text input fields wouldn't reposition above the keyboard when the address bar is on top.\r\n- Fixed and improved various browser UI issues.\r\n- Fixed several bugs that could cause a crash.\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_150_0_2_RELEASE@d269b4d](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_150_0_2_RELEASE) (released May 7, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.3.0/Reynard.ipa",
           "size": 100989951
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "9a2435f",
-          "date": "2026-04-26T15:08:37Z",
-          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.1.0...0.2.0\r\n\r\n### Engine\r\n- Added WebGPU support.\r\n- Improved overall performance, particularly in graphics rendering.\r\n- Fixed an issue where 16-bit floating-point color buffers failed to render in WebGL. \r\n- Most media files and formats can now be played or streamed directly in the browser.\r\n- Fixed the issue where a single tap would be registered as a double tap (for real this time).\r\n- Raised jetsam memory limits for child processes when the app is sideloaded via TrollStore.\r\n- Fixed crashes when visiting certain websites or playing audio with uncommon sample rates.\r\n- The iOS system font now renders correctly on websites using ‎-apple-system or ‎system-ui.\r\n- Websites now consistently display their mobile layout instead of showing a mix of mobile and desktop versions.\r\n- Added support for color, file, and date/time inputs. File inputs let you pick from your photo library, capture a photo or video with your camera, or browse files.\r\n- Updated Gecko to [FIREFOX_150_0_RELEASE@9154e5a](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_150_0_RELEASE) (released Apr 21, 2026).\r\n\r\n### Browser\r\n- Fixed numerous UI issues.\r\n- Added in-app updates. When a new version is available, you can download and install it directly from the browser settings.\r\n- Added browsing history. You can access your browsing history from the sidebar (on iPad) or the 3-dot menu in the bottom toolbar (on iPhone).\r\n- Brought back the \"Use Android User Agent\" option, which is enabled for all websites by default for better compatibility. When this option is turned off, advanced users can configure this per-site via the \"User Agent Overrides\" setting.",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.2.0/Reynard.ipa",
-          "size": 100815817
         }
       ]
     }
