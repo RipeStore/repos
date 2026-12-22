@@ -3,7 +3,7 @@
   "identifier": "com.minh-ton.Reynard",
   "website": "https://github.com/minh-ton/reynard-browser",
   "subtitle": "Official AltStore Source for Reynard Browser",
-  "description": "An experimental Gecko-based web browser for iOS 13+.",
+  "description": "A Gecko-based web browser for iOS 13+.",
   "tintColor": "#FB3728",
   "iconURL": "https://github.com/user-attachments/assets/1c42dda2-b778-4342-9f94-8f852c3ad652",
   "apps": [
@@ -11,17 +11,17 @@
       "name": "Reynard Browser",
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "Minh Ton",
-      "subtitle": "An experimental Gecko-based web browser for iOS 13+.",
-      "localizedDescription": "Reynard is a Gecko-based mobile web browser for iOS 13+.\n\nUnlike other browsers on iOS that are forced to use Apple's WebKit engine (including Safari and all third-party browsers), Reynard uses Gecko. This is the same engine that powers the Firefox browser on desktop and Android devices.\n\nThis is mainly for users on older iOS versions who are stuck with an outdated version of WebKit. Because WebKit is bundled with the OS, these devices cannot receive engine updates and often fail to load modern websites. By using Gecko which is kept up to date independently, Reynard allows these sites to work again. Users on newer iOS versions can also use the browser if they want an alternative browser engine on their device.\n\nSource code is available on GitHub at https://github.com/minh-ton/reynard-browser.",
+      "subtitle": "A Gecko-based web browser for iOS 13+.",
+      "localizedDescription": "Reynard is a Gecko-based web browser for iOS 13+.\n\nUnlike other browsers on iOS that are forced to use Apple's WebKit engine (including Safari and all third-party browsers), Reynard uses Gecko. This is the same engine that powers the Firefox browser on desktop and Android devices.\n\nBesides providing an alternative, up-to-date browser engine, Reynard supports Firefox add-ons, including more capable ad-blocking extensions, along with privacy features such as Enhanced Tracking Protection and DNS over HTTPS.\n\nSource code is available on GitHub at https://github.com/minh-ton/reynard-browser.",
       "iconURL": "https://github.com/user-attachments/assets/1c42dda2-b778-4342-9f94-8f852c3ad652",
       "tintColor": "#FB3728",
       "category": "other",
       "screenshotURLs": [
-        "https://github.com/user-attachments/assets/974e8ce1-f798-4bef-bac1-621ee535c5ee",
-        "https://github.com/user-attachments/assets/1429c985-f439-4e58-9385-0eefef4add4c",
-        "https://github.com/user-attachments/assets/a9eeaf68-828f-4ead-b619-8b9914e0ed2c",
-        "https://github.com/user-attachments/assets/bbc08422-4bf3-4928-933e-71cdad551fed",
-        "https://github.com/user-attachments/assets/cf01d298-a8d2-49ea-a557-7b1bbd1d893a"
+        "https://github.com/user-attachments/assets/62568ad7-c84c-4623-a560-f679c2a47755",
+        "https://github.com/user-attachments/assets/4c43cda8-5451-4876-9556-2529a36e0e62",
+        "https://github.com/user-attachments/assets/d213427d-c207-4129-82b4-a19b091072e0",
+        "https://github.com/user-attachments/assets/f0e7b590-63be-44cf-87c2-c790c59bd915",
+        "https://github.com/user-attachments/assets/6015bbc0-727c-4fca-9756-3ec3d256f162"
       ],
       "appPermissions": {
         "entitlements": [
@@ -44,7 +44,8 @@
           "date": "2026-12-15T13:57:08Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\r\n\r\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\r\n\r\n### Bug Fixes\r\n\r\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong glyphs on webpages.\r\n- Fixed an issue where iCloud Passwords autofill would enter the password twice on iOS 18 and earlier.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
-          "size": 111138226
+          "size": 111138226,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.25.0",
@@ -52,7 +53,8 @@
           "date": "2026-12-11T08:51:00Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on iOS 15 - 17.\r\n- Fixed an issue where tabs would occasionally disappear after closing the app on iPhone.\r\n- Fixed an issue where third-party keyboards would switch back to the system keyboard in text fields on iOS 13 and 14 (by @turboegg1145).\r\n- Fixed an issue where the browser would report incorrect or mismatched navigator values in desktop mode or from web workers.\r\n- Fixed an issue where the native fullscreen video player would appear when a website triggered fullscreen on a hidden <video> element.\r\n- Fixed an issue where the audio indicator in the address bar would not show tabs playing audio in the other browsing mode.\r\n- Clearing cookies and website data for a website now clears data for the whole site, including its subdomains.\r\n- Slightly improved the speed of JIT memory preparation on TXM-capable devices.\r\n- Reduced battery usage in the background when JIT is enabled on TXM-capable devices.\r\n\r\n### Engine\r\nUpdated Gecko to [162.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_RELEASE) (released Dec 8, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
-          "size": 111142431
+          "size": 111142431,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.24.3",
@@ -60,7 +62,8 @@
           "date": "2026-12-06T14:22:22Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
-          "size": 115436079
+          "size": 115436079,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.24.2",
@@ -68,7 +71,8 @@
           "date": "2026-12-06T05:18:17Z",
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connected.\r\n- Fixed an issue where the app would freeze when switching to JIT-less mode after a JIT enablement error on TXM-capable devices.\r\n- Fixed occasional crashes caused by UIKit auto layout being triggered off the main thread during Gecko's compositor commits.\r\n- Fixed an issue where the GPU process would repeatedly crash when opening websites with WebGL contents on iOS 13 and 14.\r\n- Fixed an issue where server-side redirects to custom URL schemes would show the \"Unknown Protocol\" error page.\r\n- Made several UI fixes and improvements.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_1_RELEASE) (released Dec 2, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
-          "size": 115436884
+          "size": 115436884,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.23.3",
@@ -76,7 +80,8 @@
           "date": "2026-11-29T10:35:01Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player while scrubbing.\r\n- Fixed an issue where certain video formats, such as AV1, VP8, VP9, 4:4:4, 12-bit, and WebM with transparency, would appear blank in the native full screen video player.\r\n- Fixed a crash on launch on iPadOS 26 and later.\r\n- Fixed a crash when closing tabs on some older iOS versions.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
-          "size": 115468532
+          "size": 115468532,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.23.1",
@@ -84,7 +89,8 @@
           "date": "2026-11-27T13:11:59Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.1...0.23.1\r\n\r\n### New Features\r\n- You can now open multiple browser windows on iPadOS.\r\n- You can now customize the toolbar by adding more buttons or replacing existing ones.\r\n- Videos now play in the native iOS video player when in full screen, with Picture-in-Picture support for videos that allow it.\r\n- Added more DNS over HTTPS providers, including Quad9 and AdGuard (by @SingularHomology).\r\n\r\n### Bug Fixes & Improvements\r\n- Improved GPU performance significantly by launching the GPU process as foreground, in which iOS does not impose GPU resource limits.\r\n- Improved the reliability of iCloud Passwords autofill when switching between fields on a login form.\r\n- The tab overview, tab bar, and sidebar now respect the Reduce Motion accessibility setting.\r\n- Reordering tabs by dragging them in the tab bar is now easier.\r\n- The media controls on the Lock Screen and in Control Center now show a Live status for livestreams.\r\n- Page rendering is no longer throttled when the device is hot, as this was triggered too often.\r\n- Navigating back or forward is now more reliable, and opening a link from a link preview no longer causes the previous page to reload when going back.\r\n- Fixed an issue where swiping from the screen edges to navigate back or forward would show a stale preview, or show the page before the swipe finished.\r\n- Fixed an issue where the crashed page error would appear even after the page was automatically recovered.\r\n- Fixed an issue where the scrollbar thumb would oscillate while scrolling, jump when dragged, or sit beneath the browser toolbars.\r\n- Fixed an issue where an add-on icon that failed to load would make the address bar menu refresh repeatedly, causing high CPU usage.\r\n- Fixed several UI issues.\r\n\r\n### Translations\r\nAdded Korean translation.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_RELEASE) (released Nov 24, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard.ipa",
-          "size": 115485870
+          "size": 115485870,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.22.1",
@@ -92,7 +98,8 @@
           "date": "2026-11-17T15:55:14Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.0...0.22.1\r\n\r\nThis is a minor release that fixes issues found in 0.22.0. For the complete list of changes, see the [0.22.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.22.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where WebRender would occasionally fall back to software rendering when opening a new tab or switching to an existing one.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.1/Reynard.ipa",
-          "size": 113650739
+          "size": 113650739,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.22.0",
@@ -100,7 +107,8 @@
           "date": "2026-11-17T07:43:19Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.21.0...0.22.0\r\n\r\n### New Features\r\n- Online PDF files now open in the mobile PDF viewer instead of the desktop version.\r\n- Links with custom URL schemes can now open in their corresponding apps on your device.\r\n\r\n### Bug Fixes & Improvements\r\n- WebGL content is now rendered using Apple’s Metal graphics API through ANGLE, which can improve performance on some sites.\r\n- Made minor performance optimizations, particularly when the browser is in the background or the device is hot.\r\n- Fixed an issue where add-on update checks would always report that no updates were available.\r\n- Fixed an issue where typing Vietnamese in rich text editors or contenteditable elements could duplicate characters when entering accents or pressing Backspace.\r\n- Fixed an issue where the browser could not connect to any websites when DNS over HTTPS was enabled with Max Protection.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [160.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_160_0_RELEASE) (released Nov 10, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.0/Reynard.ipa",
-          "size": 113650109
+          "size": 113650109,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.21.0",
@@ -108,7 +116,8 @@
           "date": "2026-11-10T11:09:08Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.20.1...0.21.0\r\n\r\n### New Features\r\n\r\n- Added preliminary support for Web MIDI, allowing websites to use your MIDI devices.\r\n- Webpages can now ask you to confirm before leaving, so you don't lose unsaved changes.\r\n- You can now long-press or right-click entries in the Bookmarks and History pages to copy, open in a new tab, edit, or delete them.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [159.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_159_0_1_RELEASE) (released Nov 3, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.21.0/Reynard.ipa",
-          "size": 111496704
+          "size": 111496704,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.20.1",
@@ -116,7 +125,8 @@
           "date": "2026-11-05T12:23:29Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.20.0...0.20.1\r\n\r\nThis is a minor release that fixes issues found in 0.20.0. For the complete list of changes, see the [0.20.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.20.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where signing in to most websites would fail.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.20.1/Reynard.ipa",
-          "size": 111460493
+          "size": 111460493,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.20.0",
@@ -124,7 +134,8 @@
           "date": "2026-11-02T09:00:02Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.19.0...0.20.0\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [159.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_159_0_RELEASE) (released Oct 27, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.20.0/Reynard.ipa",
-          "size": 111452819
+          "size": 111452819,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.19.0",
@@ -132,7 +143,8 @@
           "date": "2026-10-25T12:56:01Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.18.0...0.19.0\r\n\r\n### New Features\r\n- Added support for game controllers.\r\n- You can now import and export your bookmarks, history, and add-ons:\r\n  - Bookmarks can be imported from and exported to other browsers as an HTML file.\r\n  - History can be imported from Safari or Google Takeout (Chrome), and exported in Safari's format.\r\n  - Add-ons can be imported from and exported to another Reynard install.\r\n\r\n### Bug Fixes & Improvements\r\n- Webpages that fail to load now show an error page explaining what went wrong, with options to try again or go back.\r\n- You can now right-click a Favorite site on the homepage using a pointer device to reveal its context menu.\r\n- Fixed an issue where pull to refresh would occasionally get stuck, with the refresh spinner appearing indefinitely.\r\n- Fixed numerous UI issues.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [158.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_158_0_1_RELEASE) (released Oct 20, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.19.0/Reynard.ipa",
-          "size": 111139976
+          "size": 111139976,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.18.0",
@@ -140,7 +152,8 @@
           "date": "2026-10-18T01:21:55Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.17.1...0.18.0\r\n\r\n### New Features\r\n- When a webpage uses a keyboard shortcut that conflicts with one of the app's, the first press now goes to the webpage, and a hint appears in the address bar letting you press the shortcut again to trigger the app's.\r\n\r\n### Improvements\r\n- Scrolling on webpages is now smoother and more accurate.\r\n- Improved audio handling, with better echo cancellation, voice processing, recovery after interruptions, and handling of audio device changes.\r\n\r\n### Bug Fixes\r\n- Fixed an issue where keyboard shortcuts would not be recognized by websites after using Find in Page or a <select> element.\r\n- Fixed an issue where the image preview and its actions would not work on certain images, such as those requiring authentication or in the WebP format.\r\n- Fixed an issue where tapping the status bar to scroll to the top would not scroll completely to the top of the webpage when using the top address bar.\r\n- Fixed an issue where touches on some webpages would land in the wrong place.\r\n- Added small performance improvements and fixed several UI issues.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [158.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_158_0_RELEASE) (released Oct 13, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.18.0/Reynard.ipa",
-          "size": 109731773
+          "size": 109731773,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.17.1",
@@ -148,7 +161,8 @@
           "date": "2026-10-12T06:12:24Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.17.0...0.17.1\r\n\r\nThis is a minor release that fixes issues found in 0.17.0. For the complete list of changes, see the [0.17.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.17.0).\r\n\r\n### Bug Fixes & Improvements\r\n- Text selections outside input fields now offer more actions, such as Look Up, Find Selection, Translate, and Share.\r\n- Fixed a crash when editing in scrollable text fields on iOS 14 and older.\r\n- Fixed an issue where touching the selection handles to drag them would clear the selection in text fields on some webpages.\r\n- Fixed an issue where the caret and text selection would not stay aligned with sticky text while scrolling.\r\n- Fixed an issue where tapping a focused text field or caret would not bring up the edit menu on iOS 17 and later.\r\n- Fixed an issue where images copied from another app would not paste into webpages.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.17.1/Reynard.ipa",
-          "size": 109225943
+          "size": 109225943,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.17.0",
@@ -156,7 +170,8 @@
           "date": "2026-10-11T06:01:38Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.16.0...0.17.0\r\n\r\n### Improvements\r\n- The native text input integration has been rewritten from scratch, so typing now feels truly native, supports nearly all iOS text editing behaviors, and is significantly more stable.\r\n\r\n### New Features\r\n- The address bar now automatically focuses for input on new tab pages when using a physical keyboard.\r\n- You can now cycle between tabs using the Ctrl + Tab and Shift + Ctrl + Tab keyboard shortcuts.\r\n\r\n### Bug Fixes\r\n- Fixed an issue where a tab would appear blank after closing another tab in the tab overview.\r\n- Fixed an issue where dragging the iPad floating keyboard or shortcut bar would push the web view upward.\r\n- Fixed an issue where taps would sometimes land in the wrong spot on some iframe elements when the scroll to hide toolbar is enabled.\r\n- Fixed several UI issues.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [157.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_157_0_1_RELEASE) (released Oct 6, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.17.0/Reynard.ipa",
-          "size": 109222723
+          "size": 109222723,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.16.0",
@@ -164,7 +179,8 @@
           "date": "2026-10-04T13:42:17Z",
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.15.0...0.16.0\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the iPad floating keyboard pushed the web view upward.\r\n\r\n### Engine\r\nUpdated Gecko to [157.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_157_0_RELEASE) (released Sep 29, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.16.0/Reynard.ipa",
-          "size": 109163229
+          "size": 109163229,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.15.0",
@@ -172,7 +188,8 @@
           "date": "2026-09-27T08:38:17Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.14.1...0.15.0\r\n\r\n### New Features\r\n- Added support for printing a webpage or an online PDF viewed in the browser, accessible as a **Print** option in the share sheet or with the Command + P keyboard shortcut.\r\n- You can now see which tab is playing audio and mute tabs directly from the address bar.\r\n- You can now configure whether Reader Mode is shown automatically for a specific website or for all websites.\r\n- Built-in add-on pages, such as those that provide a custom new tab appearance, can now be set as your new tab page.\r\n- For links that open in a new tab automatically or from the context menu, you can now return to the opener tab using the back button, or by swiping from the left edge of the screen to the right.\r\n\r\n### Bug Fixes & Improvements\r\n- JIT can now be enabled on iPhone 18 Pro and iPhone 18 Pro Max.\r\n- Greatly reduced memory and power usage when the camera is active.\r\n- The Command + W keyboard shortcut now activates the adjacent tab instead of the most recently opened one.\r\n- If you set the last tab to show on startup, the browser now loads its URL immediately instead of after a short delay.\r\n- The list of recently closed tabs now clears when you remove browsing history in the browser settings.\r\n- Fixed a regression where Reader Mode’s serif font would be used as the default serif font for all websites.\r\n- Fixed numerous bugs and improved UI animations.\r\n\r\n### Translations\r\nAdded Vietnamese translation.\r\n\r\n### Engine\r\nUpdated Gecko to [156.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_156_0_1_RELEASE) (released Sep 22, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.15.0/Reynard.ipa",
-          "size": 108690287
+          "size": 108690287,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.14.1",
@@ -180,7 +197,8 @@
           "date": "2026-09-22T01:44:13Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.14.0...0.14.1\r\n\r\nThis is a minor release that fixes issues found in 0.14.0. For the complete list of changes, see the [0.14.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.14.0).\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed a crash when opening Reader Mode settings on some older iOS versions.\r\n- Fixed the system serif font not being looked up correctly on webpages and in Reader Mode.\r\n- Fixed a misleading JIT enablement banner appearing on jailbroken iOS 17.4 and later.\r\n- Fixed media playback not resuming automatically after interruptions such as dictation.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.14.1/Reynard.ipa",
-          "size": 108452990
+          "size": 108452990,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.14.0",
@@ -188,7 +206,8 @@
           "date": "2026-09-20T09:28:05Z",
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.13.1...0.14.0\r\n\r\n### New Features\r\n- Added Reader Mode.\r\n- Added preliminary support for Apple Pencil.\r\n\r\n### Bug Fixes & Improvements\r\n- Improved the reliability of navigation history restoration on startup.\r\n- Fixed taps and the text cursor sometimes landing in the wrong spot on pages with sticky headers or menus.\r\n- Fixed pinned headers, footers, and menus sometimes showing up in the wrong place when the toolbar size changes or during scrolling.\r\n- Fixed pages sometimes settling in the wrong spot after a jump, zoom, or reload, which left part of the page hidden behind the toolbar.\r\n- Fixed an issue where webpages could open with the wrong light or dark appearance on startup when the appearance chosen in Settings differs from the system's.\r\n- Fixed a crash that could occur during audio playback.\r\n\r\n### Engine\r\nUpdated Gecko to [156.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_156_0_RELEASE) (released Sep 15, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.14.0/Reynard.ipa",
-          "size": 108453095
+          "size": 108453095,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.13.1",
@@ -196,7 +215,8 @@
           "date": "2026-09-14T11:34:26Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.13.0...0.13.1\r\n\r\nThis is a minor release that addresses issues found in 0.13.0. For the full changelog, see the [0.13.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.13.0).\r\n\r\n### Bug Fixes & Improvements\r\n- Improved the reliability of text input fields repositioning above the software keyboard when editing.\r\n- Fixed issues with the new toolbar minimizing behavior introduced in 0.13.0, including mistaken taps, misaligned page elements, and out-of-place sticky headers and menus, along with better behavior when resizing or zooming.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.13.1/Reynard.ipa",
-          "size": 108070190
+          "size": 108070190,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.13.0",
@@ -204,7 +224,8 @@
           "date": "2026-09-13T10:17:30Z",
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.12.0...0.13.0\r\n\r\n### New Features\r\n- Added remote debugging support.\r\n- The toolbar now minimizes into a compact strip and expands dynamically as you scroll. You can also enable this minimized mode manually by tapping **Hide Toolbar** in the address bar menu.\r\n\r\n### Bug Fixes & Improvements\r\n- Improved the responsiveness of form control elements.\r\n- Improved the positioning of the webpage text selection menu across different devices.\r\n- Improved how text input fields reposition above the software keyboard when editing.\r\n- Fixed a crash on startup that occurred on some versions of iOS 13 and 14.\r\n- Fixed numerous UI issues.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.13.0/Reynard.ipa",
-          "size": 108082295
+          "size": 108082295,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.12.0",
@@ -212,7 +233,8 @@
           "date": "2026-09-06T11:24:49Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.11.1...0.12.0\r\n\r\n### New Features\r\n- Added DNS over HTTPS support.\r\n- Added session state restoration, which restores per-page details such as your scroll position, form data, and zoom level on startup or when a tab becomes active again.\r\n\r\n### Bug Fixes & Improvements\r\n- Webpage media now correctly pauses when media from another app starts playing.\r\n- Fixed an issue where the arrow keys would continue to be pressed after releasing the Command key on a physical keyboard.\r\n- Fixed several UI issues.\r\n\r\n### Translations\r\n\r\nAdded Chinese (Traditional) and German translations.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\nUpdated Gecko to [155.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_155_0_1_RELEASE) (released Sep 4, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.12.0/Reynard.ipa",
-          "size": 110390729
+          "size": 110390729,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.11.1",
@@ -220,7 +242,8 @@
           "date": "2026-08-30T13:08:56Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.11.0...0.11.1\r\n\r\nThis is a minor release that addresses issues found in 0.11.0. For the full changelog, see the [0.11.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.11.0).\r\n\r\n### Bug Fixes\r\n- Fixed a regression on some iOS versions where the iPad keyboard shortcuts bar appeared while the keyboard was inactive, obscuring web content at the bottom of the screen.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.11.1/Reynard.ipa",
-          "size": 110003529
+          "size": 110003529,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.11.0",
@@ -228,7 +251,8 @@
           "date": "2026-08-30T05:22:57Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.10.1...0.11.0\r\n\r\n### New Features\r\n\r\n- Added a webpage hard reload feature, which you can trigger by long-pressing the reload button in the address bar or with the Shift + Command + R keyboard shortcut (by @Antisophy).\r\n- You can now pull down from the top of a webpage with two fingers on a trackpad to reload the page.\r\n- Added new settings to enable or disable individual browser gestures.\r\n- You can now tap a downloaded file in the Downloads page to preview its contents. Downloaded HTML files can also be opened in a new browser tab.\r\n- Added the ability to pause and resume downloads.\r\n\r\n### Bug Fixes & Improvements\r\n\r\n- Improved add-ons' clipboard and downloads handling, so add-ons that rely on these should now work correctly.\r\n- Improved the responsiveness of back and forward navigation.\r\n- Improved browser startup speed when you have lots of tabs by loading them lazily (by @Meteony).\r\n- Reduced overall resource usage, especially during page scrolling and when a tab is backgrounded.\r\n- Fixed an issue where the GPU process would crash repeatedly when interacting with graphics-heavy websites on A8X devices.\r\n- Fixed a regression where camera, microphone, or location prompts would not take effect and default to deny.\r\n- Fixed an issue where in-progress downloads would stall when the tab they originated from was closed.\r\n- Fixed an issue where the Shift key would remain pressed after being pressed once on a physical keyboard.\r\n- Fixed an issue where right-clicking with a mouse or trackpad would not bring up the webpage's own context menu.\r\n- Fixed occasional crashes when closing multiple tabs in the tab overview with lots of tabs already open.\r\n- Fixed an issue where the area of the web view beneath the bottom toolbar would not respond to touches when the toolbar is collapsed.\r\n- Fixed an issue where the browser would not exit full screen when navigating to a website from history or bookmarks in the sidebar.\r\n- Some tabs no longer occasionally start up with an empty title.\r\n- Fixed numerous UI issues.\r\n\r\n### Translations\r\n\r\nAdded Czech and Polish translations.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\nUpdated Gecko to [154.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_154_0_1_RELEASE) (released Aug 25, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.11.0/Reynard.ipa",
-          "size": 110002966
+          "size": 110002966,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.10.1",
@@ -236,7 +260,8 @@
           "date": "2026-08-17T09:20:36Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.10.0...0.10.1\r\n\r\nThis is a minor release that addresses several issues found in 0.10.0. For the complete notes, see the [0.10.0 release note](https://github.com/minh-ton/reynard-browser/releases/tag/0.10.0).\r\n\r\n### Bug Fixes\r\n- Fixed a regression where the menu for selecting files or photos would not appear when uploading files.\r\n- Fixed an issue where keyboard shortcuts using the Shift key would not work on webpages.",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.10.1/Reynard.ipa",
-          "size": 107051885
+          "size": 107051885,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.10.0",
@@ -244,7 +269,8 @@
           "date": "2026-08-17T00:06:38Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.9.0...0.10.0\r\n\r\n### New Features\r\n- Added mouse, trackpad, and physical keyboard support (with keyboard shortcuts!) on iPadOS 13.4 and later.\r\n- You can now set a wallpaper for the Homepage.\r\n- The toolbars and tab bar now hide and reappear dynamically as you scroll the web content.\r\n- Added more context menus across the toolbar buttons, link previews, and image previews.\r\n- Added a Find in Page feature, accessible from the address bar menu.\r\n- Added Web Share support, so websites can share content through the system share sheet.\r\n\r\n### Bug Fixes & Improvements\r\n- Redesigned the tab bar and toolbar and made animations more responsive.\r\n- Full screen no longer forces landscape, so portrait videos and pages stay in portrait as the web content intends.\r\n- Screen autolock now resumes when full screen media is paused or stopped.\r\n- The browser now uses the highest quality favicon available from a website.\r\n- The navigator identity is now kept consistent with the compatibility user agent.\r\n- Fixed a crash that occurred after an orientation change on iOS 13.\r\n- Fixed a crash that occurred when opening a link in a new tab while in full screen.\r\n- Fixed launch crash on libhooker-based jailbreaks (by @erv5) and on iOS 13.\r\n- Fixed an issue where opening a private tab from the link preview menu would use a non-private session.\r\n- Fixed duplicated homepage tabs being created on startup.\r\n\r\n### Translations\r\n\r\nAdded Japanese translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_153_0_4_RELEASE@c178247](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_153_0_4_RELEASE) (released Aug 11, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.10.0/Reynard.ipa",
-          "size": 107052547
+          "size": 107052547,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.9.0",
@@ -252,7 +278,8 @@
           "date": "2026-07-26T17:28:45Z",
           "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.8.0...0.9.0\r\n\r\n### New Features\r\n- Added pull-to-refresh gesture.\r\n- You can now tap the status bar to scroll to the top of the webpage.\r\n- Added HTTP-only mode setting.\r\n- Added Enhanced Tracking Protection and Global Privacy Control settings.\r\n- You can now configure the website mode (Request Desktop Website) for each website individually.\r\n- Added the ability to clear the cookies & website data of a website individually.\r\n- Added the ability to hide the recommendations or new updates banner on the homepage.\r\n- Added a top sites list for the search suggestion completion.\r\n\r\n### Bug Fixes & Improvements\r\n- Tabs now persist when they are killed by the OS in the background, and recover automatically when you select them.\r\n- Tabs now show an error message when crashed or killed in the foreground, and are recoverable instead of closing unexpectedly.\r\n- Non-top-level and error visits are no longer present in the history list.\r\n- Tab overview cards no longer jump unexpectedly when long pressing them.\r\n- Fixed a crash that occurred after orientation change when the sidebar is open on iPads.\r\n- Toolbar buttons' touch target size is now increased, making it easier to tap them.\r\n\r\n### Translations\r\n\r\nAdded Russian translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_153_0_RELEASE@f1b6c0f](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_153_0_RELEASE) (released Jul 21, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.9.0/Reynard.ipa",
-          "size": 109141356
+          "size": 109141356,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.8.0",
@@ -260,7 +287,8 @@
           "date": "2026-07-19T16:20:41Z",
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.7.0...0.8.0\r\n\r\n### New Features\r\nAdded iCloud OTP and Passwords autofill. \r\n\r\n**Note**: Due to the lack of private entitlements, a few functions will not work as intended:\r\n- OTP codes from Messages will not autofill.\r\n- The OTP autofill chip will be shown as a generic **Passwords** chip on the keyboard. To fill an OTP code from iCloud Passwords, tap the **Passwords** chip, browse to the account requesting the code, and tap its OTP code.\r\n- To bring a Safari-like password autofill experience, Reynard uses a [custom reimplementation](https://github.com/minh-ton/reynard-browser/blob/752ff83bdf3d7a87d08c0298b1bb698acc3b2d62/patches/mobile/shared/modules/geckoview/FormFieldClassifier.sys.mjs.patch) of how Safari classifies login, registration form, and OTP field elements. It covers most cases but does not fully match Safari's accuracy, so false positives may occur.\r\n\r\n### Bug Fixes & Improvements\r\n- Videos and audio inside link previews are now muted.\r\n- The app's language setting now uses the full language reported by iOS.\r\n- Fixed an issue where opening a link preview would cause visited links to lose their purple color.\r\n- Downloading files from some file sharing services now works correctly.\r\n- Fixed the empty selection highlight appearing when deleting long text.\r\n- Fixed an issue where blank spaces would appear or text would be deleted after dictation ends.\r\n- Fixed an issue where videos could not be unpaused using headphones.\r\n- Fixed the media seeking buttons not working on the Lock Screen and in Control Center.\r\n- Prompt elements now appear correctly on add-on popups.\r\n- Fixed an issue where a long add-on list on the address bar menu would flicker while scrolling.\r\n\r\n### Translations\r\n\r\nAdded Simplified Chinese and French translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_152_0_6_RELEASE@27b462b](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_6_RELEASE) (released Jul 14, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.8.0/Reynard.ipa",
-          "size": 108266929
+          "size": 108266929,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.7.0",
@@ -268,7 +296,8 @@
           "date": "2026-07-12T14:26:10Z",
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.6.0...0.7.0\r\n\r\n### New Features\r\n- Website language now follows your device's preferred language by default, and can be configured in the new **Languages** setting.\r\n- You can now swipe left on a tab to close it in the tab overview (by @iCrazeiOS).\r\n- You can now swipe right or left from the screen edges to go back or forward to the previous or next page in your navigation history.\r\n\r\n### Bug Fixes & Improvements\r\n- Swiping the address bar to switch between tabs now feels more responsive (by @iCrazeiOS).\r\n- Improved the smoothness of the tab overview presentation and dismissal animations.\r\n- Fixed an issue where WAV files would not play.\r\n- Fixed an issue where video players would error out or play without sound after browser startup.\r\n- Fixed an issue where text rendered using Canvas2D would not be visible.\r\n- Visited links now correctly display their purple color.\r\n- Fixed several UI issues:\r\n  - The iPadOS 26 window control buttons no longer overlap with the sidebar button.\r\n  - The launch screen now respects iOS Dark Mode instead of always displaying as white (by @iCrazeiOS).\r\n  - Fixed an issue where opening a private tab from a non-private one would show the tab bar even with only one tab open.\r\n  - Fixed an issue where the non-private homepage would show the **Private Browsing** section after restoring from a private tab on startup.\r\n\r\n### Translations\r\nReynard Browser is now open for translations on [Crowdin](https://crowdin.com/project/reynard-browser)!\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_5_RELEASE@ced8f3c](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_5_RELEASE) (released Jul 7, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.7.0/Reynard.ipa",
-          "size": 107799870
+          "size": 107799870,
+          "minOSVersion": "17.4"
         },
         {
           "version": "0.6.0",
@@ -276,7 +305,552 @@
           "date": "2026-07-05T11:52:26Z",
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.5.0...0.6.0\r\n\r\n### Bug Fixes & Improvements\r\n- Inactive tabs now use fewer resources.\r\n- Improved browsing performance and lowered CPU and memory usage through newly-implemented optimizations.\r\n- Playback of supported video formats is now handled by the GPU, significantly reducing resource and power usage while making the device less prone to overheating.\r\n- Fixed an issue where enabling JIT on devices without TXM support on iOS 26 would cause websites to crash after a while.\r\n- Fixed an issue where CJK characters were not displayed correctly on some devices.\r\n- Fixed an issue where the Korean input method could not properly join Hangul jamo together.\r\n- Fixed an issue where prompt elements such as <select> and <input> would not activate on tap.\r\n- Fixed an issue where setting a playback speed other than 1.0 would cause videos to stop playing.\r\n- Fixed an issue where closing a tab would not clear the Now Playing info from the Control Center or Lock Screen.\r\n- Fixed an issue where emojis using a zero-width joiner were not deleted properly.\r\n- Fixed an issue where tapping outside a focused text editor would bring up the text editing action menu.\r\n- Fixed an issue where downloaded files could not be located when opened in the Files app on some iOS versions.\r\n- Fixed an issue where the **Open in New Tab** and **Open in Private Tab** actions would not work when link previews are turned off.\r\n- Fixed an issue where the share sheet for the image preview **Share** action was incorrectly placed and sized.\r\n- Fixed an issue where URLs from the library view in compact layout would not open in iPad Slide Over mode.\r\n - Fixed an issue where opening certain UI components, such as the address bar menu or the sidebar, would drop the frame rate on ProMotion devices.\r\n - The iPadOS keyboard shortcut bar is now hidden so it does not obscure web content when the virtual keyboard is hidden.\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_4_RELEASE@d4faced](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_4_RELEASE) (released Jun 30, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.6.0/Reynard.ipa",
-          "size": 107707077
+          "size": 107707077,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "trollstore": [
+        {
+          "version": "0.25.1",
+          "buildVersion": "b23e5be",
+          "date": "2026-12-15T13:57:08Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\r\n\r\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\r\n\r\n### Bug Fixes\r\n\r\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong glyphs on webpages.\r\n- Fixed an issue where iCloud Passwords autofill would enter the password twice on iOS 18 and earlier.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-TrollStore.tipa",
+          "size": 111237702,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.25.0",
+          "buildVersion": "1b0bde3",
+          "date": "2026-12-11T08:51:00Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on iOS 15 - 17.\r\n- Fixed an issue where tabs would occasionally disappear after closing the app on iPhone.\r\n- Fixed an issue where third-party keyboards would switch back to the system keyboard in text fields on iOS 13 and 14 (by @turboegg1145).\r\n- Fixed an issue where the browser would report incorrect or mismatched navigator values in desktop mode or from web workers.\r\n- Fixed an issue where the native fullscreen video player would appear when a website triggered fullscreen on a hidden <video> element.\r\n- Fixed an issue where the audio indicator in the address bar would not show tabs playing audio in the other browsing mode.\r\n- Clearing cookies and website data for a website now clears data for the whole site, including its subdomains.\r\n- Slightly improved the speed of JIT memory preparation on TXM-capable devices.\r\n- Reduced battery usage in the background when JIT is enabled on TXM-capable devices.\r\n\r\n### Engine\r\nUpdated Gecko to [162.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_RELEASE) (released Dec 8, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-TrollStore.tipa",
+          "size": 111241903,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.24.3",
+          "buildVersion": "7c091b9",
+          "date": "2026-12-06T14:22:22Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-TrollStore.tipa",
+          "size": 115533562,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.24.2",
+          "buildVersion": "d9ef102",
+          "date": "2026-12-06T05:18:17Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connected.\r\n- Fixed an issue where the app would freeze when switching to JIT-less mode after a JIT enablement error on TXM-capable devices.\r\n- Fixed occasional crashes caused by UIKit auto layout being triggered off the main thread during Gecko's compositor commits.\r\n- Fixed an issue where the GPU process would repeatedly crash when opening websites with WebGL contents on iOS 13 and 14.\r\n- Fixed an issue where server-side redirects to custom URL schemes would show the \"Unknown Protocol\" error page.\r\n- Made several UI fixes and improvements.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_1_RELEASE) (released Dec 2, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard-TrollStore.tipa",
+          "size": 115534384,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.23.3",
+          "buildVersion": "337bc70",
+          "date": "2026-11-29T10:35:01Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player while scrubbing.\r\n- Fixed an issue where certain video formats, such as AV1, VP8, VP9, 4:4:4, 12-bit, and WebM with transparency, would appear blank in the native full screen video player.\r\n- Fixed a crash on launch on iPadOS 26 and later.\r\n- Fixed a crash when closing tabs on some older iOS versions.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-TrollStore.tipa",
+          "size": 115566145,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.23.1",
+          "buildVersion": "559d2f4",
+          "date": "2026-11-27T13:11:59Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.1...0.23.1\r\n\r\n### New Features\r\n- You can now open multiple browser windows on iPadOS.\r\n- You can now customize the toolbar by adding more buttons or replacing existing ones.\r\n- Videos now play in the native iOS video player when in full screen, with Picture-in-Picture support for videos that allow it.\r\n- Added more DNS over HTTPS providers, including Quad9 and AdGuard (by @SingularHomology).\r\n\r\n### Bug Fixes & Improvements\r\n- Improved GPU performance significantly by launching the GPU process as foreground, in which iOS does not impose GPU resource limits.\r\n- Improved the reliability of iCloud Passwords autofill when switching between fields on a login form.\r\n- The tab overview, tab bar, and sidebar now respect the Reduce Motion accessibility setting.\r\n- Reordering tabs by dragging them in the tab bar is now easier.\r\n- The media controls on the Lock Screen and in Control Center now show a Live status for livestreams.\r\n- Page rendering is no longer throttled when the device is hot, as this was triggered too often.\r\n- Navigating back or forward is now more reliable, and opening a link from a link preview no longer causes the previous page to reload when going back.\r\n- Fixed an issue where swiping from the screen edges to navigate back or forward would show a stale preview, or show the page before the swipe finished.\r\n- Fixed an issue where the crashed page error would appear even after the page was automatically recovered.\r\n- Fixed an issue where the scrollbar thumb would oscillate while scrolling, jump when dragged, or sit beneath the browser toolbars.\r\n- Fixed an issue where an add-on icon that failed to load would make the address bar menu refresh repeatedly, causing high CPU usage.\r\n- Fixed several UI issues.\r\n\r\n### Translations\r\nAdded Korean translation.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_RELEASE) (released Nov 24, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard-TrollStore.tipa",
+          "size": 115583493,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.22.1",
+          "buildVersion": "2222a37",
+          "date": "2026-11-17T15:55:14Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.0...0.22.1\r\n\r\nThis is a minor release that fixes issues found in 0.22.0. For the complete list of changes, see the [0.22.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.22.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where WebRender would occasionally fall back to software rendering when opening a new tab or switching to an existing one.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.1/Reynard-TrollStore.tipa",
+          "size": 113747270,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.22.0",
+          "buildVersion": "fde6cbf",
+          "date": "2026-11-17T07:43:19Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.21.0...0.22.0\r\n\r\n### New Features\r\n- Online PDF files now open in the mobile PDF viewer instead of the desktop version.\r\n- Links with custom URL schemes can now open in their corresponding apps on your device.\r\n\r\n### Bug Fixes & Improvements\r\n- WebGL content is now rendered using Apple’s Metal graphics API through ANGLE, which can improve performance on some sites.\r\n- Made minor performance optimizations, particularly when the browser is in the background or the device is hot.\r\n- Fixed an issue where add-on update checks would always report that no updates were available.\r\n- Fixed an issue where typing Vietnamese in rich text editors or contenteditable elements could duplicate characters when entering accents or pressing Backspace.\r\n- Fixed an issue where the browser could not connect to any websites when DNS over HTTPS was enabled with Max Protection.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [160.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_160_0_RELEASE) (released Nov 10, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.0/Reynard-TrollStore.tipa",
+          "size": 113746636,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.21.0",
+          "buildVersion": "85a507c",
+          "date": "2026-11-10T11:09:08Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.20.1...0.21.0\r\n\r\n### New Features\r\n\r\n- Added preliminary support for Web MIDI, allowing websites to use your MIDI devices.\r\n- Webpages can now ask you to confirm before leaving, so you don't lose unsaved changes.\r\n- You can now long-press or right-click entries in the Bookmarks and History pages to copy, open in a new tab, edit, or delete them.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [159.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_159_0_1_RELEASE) (released Nov 3, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.21.0/Reynard-TrollStore.tipa",
+          "size": 111593127,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.20.1",
+          "buildVersion": "219bc31",
+          "date": "2026-11-05T12:23:29Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.20.0...0.20.1\r\n\r\nThis is a minor release that fixes issues found in 0.20.0. For the complete list of changes, see the [0.20.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.20.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where signing in to most websites would fail.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.20.1/Reynard-TrollStore.tipa",
+          "size": 111556566,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.20.0",
+          "buildVersion": "e81351f",
+          "date": "2026-11-02T09:00:02Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.19.0...0.20.0\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [159.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_159_0_RELEASE) (released Oct 27, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.20.0/Reynard-TrollStore.tipa",
+          "size": 111548576,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.19.0",
+          "buildVersion": "24a99b7",
+          "date": "2026-10-25T12:56:01Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.18.0...0.19.0\r\n\r\n### New Features\r\n- Added support for game controllers.\r\n- You can now import and export your bookmarks, history, and add-ons:\r\n  - Bookmarks can be imported from and exported to other browsers as an HTML file.\r\n  - History can be imported from Safari or Google Takeout (Chrome), and exported in Safari's format.\r\n  - Add-ons can be imported from and exported to another Reynard install.\r\n\r\n### Bug Fixes & Improvements\r\n- Webpages that fail to load now show an error page explaining what went wrong, with options to try again or go back.\r\n- You can now right-click a Favorite site on the homepage using a pointer device to reveal its context menu.\r\n- Fixed an issue where pull to refresh would occasionally get stuck, with the refresh spinner appearing indefinitely.\r\n- Fixed numerous UI issues.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [158.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_158_0_1_RELEASE) (released Oct 20, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.19.0/Reynard-TrollStore.tipa",
+          "size": 111235751,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.18.0",
+          "buildVersion": "860bb6f",
+          "date": "2026-10-18T01:21:55Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.17.1...0.18.0\r\n\r\n### New Features\r\n- When a webpage uses a keyboard shortcut that conflicts with one of the app's, the first press now goes to the webpage, and a hint appears in the address bar letting you press the shortcut again to trigger the app's.\r\n\r\n### Improvements\r\n- Scrolling on webpages is now smoother and more accurate.\r\n- Improved audio handling, with better echo cancellation, voice processing, recovery after interruptions, and handling of audio device changes.\r\n\r\n### Bug Fixes\r\n- Fixed an issue where keyboard shortcuts would not be recognized by websites after using Find in Page or a <select> element.\r\n- Fixed an issue where the image preview and its actions would not work on certain images, such as those requiring authentication or in the WebP format.\r\n- Fixed an issue where tapping the status bar to scroll to the top would not scroll completely to the top of the webpage when using the top address bar.\r\n- Fixed an issue where touches on some webpages would land in the wrong place.\r\n- Added small performance improvements and fixed several UI issues.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [158.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_158_0_RELEASE) (released Oct 13, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.18.0/Reynard-TrollStore.tipa",
+          "size": 109817261,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.17.1",
+          "buildVersion": "c4b79f7",
+          "date": "2026-10-12T06:12:24Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.17.0...0.17.1\r\n\r\nThis is a minor release that fixes issues found in 0.17.0. For the complete list of changes, see the [0.17.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.17.0).\r\n\r\n### Bug Fixes & Improvements\r\n- Text selections outside input fields now offer more actions, such as Look Up, Find Selection, Translate, and Share.\r\n- Fixed a crash when editing in scrollable text fields on iOS 14 and older.\r\n- Fixed an issue where touching the selection handles to drag them would clear the selection in text fields on some webpages.\r\n- Fixed an issue where the caret and text selection would not stay aligned with sticky text while scrolling.\r\n- Fixed an issue where tapping a focused text field or caret would not bring up the edit menu on iOS 17 and later.\r\n- Fixed an issue where images copied from another app would not paste into webpages.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.17.1/Reynard-TrollStore.tipa",
+          "size": 109311241,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.17.0",
+          "buildVersion": "cd934ca",
+          "date": "2026-10-11T06:01:38Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.16.0...0.17.0\r\n\r\n### Improvements\r\n- The native text input integration has been rewritten from scratch, so typing now feels truly native, supports nearly all iOS text editing behaviors, and is significantly more stable.\r\n\r\n### New Features\r\n- The address bar now automatically focuses for input on new tab pages when using a physical keyboard.\r\n- You can now cycle between tabs using the Ctrl + Tab and Shift + Ctrl + Tab keyboard shortcuts.\r\n\r\n### Bug Fixes\r\n- Fixed an issue where a tab would appear blank after closing another tab in the tab overview.\r\n- Fixed an issue where dragging the iPad floating keyboard or shortcut bar would push the web view upward.\r\n- Fixed an issue where taps would sometimes land in the wrong spot on some iframe elements when the scroll to hide toolbar is enabled.\r\n- Fixed several UI issues.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [157.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_157_0_1_RELEASE) (released Oct 6, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.17.0/Reynard-TrollStore.tipa",
+          "size": 109308328,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.16.0",
+          "buildVersion": "63fb54d",
+          "date": "2026-10-04T13:42:17Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.15.0...0.16.0\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the iPad floating keyboard pushed the web view upward.\r\n\r\n### Engine\r\nUpdated Gecko to [157.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_157_0_RELEASE) (released Sep 29, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.16.0/Reynard-TrollStore.tipa",
+          "size": 109248801,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.15.0",
+          "buildVersion": "a3315eb",
+          "date": "2026-09-27T08:38:17Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.14.1...0.15.0\r\n\r\n### New Features\r\n- Added support for printing a webpage or an online PDF viewed in the browser, accessible as a **Print** option in the share sheet or with the Command + P keyboard shortcut.\r\n- You can now see which tab is playing audio and mute tabs directly from the address bar.\r\n- You can now configure whether Reader Mode is shown automatically for a specific website or for all websites.\r\n- Built-in add-on pages, such as those that provide a custom new tab appearance, can now be set as your new tab page.\r\n- For links that open in a new tab automatically or from the context menu, you can now return to the opener tab using the back button, or by swiping from the left edge of the screen to the right.\r\n\r\n### Bug Fixes & Improvements\r\n- JIT can now be enabled on iPhone 18 Pro and iPhone 18 Pro Max.\r\n- Greatly reduced memory and power usage when the camera is active.\r\n- The Command + W keyboard shortcut now activates the adjacent tab instead of the most recently opened one.\r\n- If you set the last tab to show on startup, the browser now loads its URL immediately instead of after a short delay.\r\n- The list of recently closed tabs now clears when you remove browsing history in the browser settings.\r\n- Fixed a regression where Reader Mode’s serif font would be used as the default serif font for all websites.\r\n- Fixed numerous bugs and improved UI animations.\r\n\r\n### Translations\r\nAdded Vietnamese translation.\r\n\r\n### Engine\r\nUpdated Gecko to [156.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_156_0_1_RELEASE) (released Sep 22, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.15.0/Reynard-TrollStore.tipa",
+          "size": 108776530,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.14.1",
+          "buildVersion": "9d27b3d",
+          "date": "2026-09-22T01:44:13Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.14.0...0.14.1\r\n\r\nThis is a minor release that fixes issues found in 0.14.0. For the complete list of changes, see the [0.14.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.14.0).\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed a crash when opening Reader Mode settings on some older iOS versions.\r\n- Fixed the system serif font not being looked up correctly on webpages and in Reader Mode.\r\n- Fixed a misleading JIT enablement banner appearing on jailbroken iOS 17.4 and later.\r\n- Fixed media playback not resuming automatically after interruptions such as dictation.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.14.1/Reynard-TrollStore.tipa",
+          "size": 108552628,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.14.0",
+          "buildVersion": "0019395",
+          "date": "2026-09-20T09:28:05Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.13.1...0.14.0\r\n\r\n### New Features\r\n- Added Reader Mode.\r\n- Added preliminary support for Apple Pencil.\r\n\r\n### Bug Fixes & Improvements\r\n- Improved the reliability of navigation history restoration on startup.\r\n- Fixed taps and the text cursor sometimes landing in the wrong spot on pages with sticky headers or menus.\r\n- Fixed pinned headers, footers, and menus sometimes showing up in the wrong place when the toolbar size changes or during scrolling.\r\n- Fixed pages sometimes settling in the wrong spot after a jump, zoom, or reload, which left part of the page hidden behind the toolbar.\r\n- Fixed an issue where webpages could open with the wrong light or dark appearance on startup when the appearance chosen in Settings differs from the system's.\r\n- Fixed a crash that could occur during audio playback.\r\n\r\n### Engine\r\nUpdated Gecko to [156.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_156_0_RELEASE) (released Sep 15, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.14.0/Reynard-TrollStore.tipa",
+          "size": 108552657,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.13.1",
+          "buildVersion": "2dbc75e",
+          "date": "2026-09-14T11:34:26Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.13.0...0.13.1\r\n\r\nThis is a minor release that addresses issues found in 0.13.0. For the full changelog, see the [0.13.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.13.0).\r\n\r\n### Bug Fixes & Improvements\r\n- Improved the reliability of text input fields repositioning above the software keyboard when editing.\r\n- Fixed issues with the new toolbar minimizing behavior introduced in 0.13.0, including mistaken taps, misaligned page elements, and out-of-place sticky headers and menus, along with better behavior when resizing or zooming.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.13.1/Reynard-TrollStore.tipa",
+          "size": 108168749,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.13.0",
+          "buildVersion": "182a287",
+          "date": "2026-09-13T10:17:30Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.12.0...0.13.0\r\n\r\n### New Features\r\n- Added remote debugging support.\r\n- The toolbar now minimizes into a compact strip and expands dynamically as you scroll. You can also enable this minimized mode manually by tapping **Hide Toolbar** in the address bar menu.\r\n\r\n### Bug Fixes & Improvements\r\n- Improved the responsiveness of form control elements.\r\n- Improved the positioning of the webpage text selection menu across different devices.\r\n- Improved how text input fields reposition above the software keyboard when editing.\r\n- Fixed a crash on startup that occurred on some versions of iOS 13 and 14.\r\n- Fixed numerous UI issues.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.13.0/Reynard-TrollStore.tipa",
+          "size": 108181103,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.12.0",
+          "buildVersion": "9f99073",
+          "date": "2026-09-06T11:24:49Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.11.1...0.12.0\r\n\r\n### New Features\r\n- Added DNS over HTTPS support.\r\n- Added session state restoration, which restores per-page details such as your scroll position, form data, and zoom level on startup or when a tab becomes active again.\r\n\r\n### Bug Fixes & Improvements\r\n- Webpage media now correctly pauses when media from another app starts playing.\r\n- Fixed an issue where the arrow keys would continue to be pressed after releasing the Command key on a physical keyboard.\r\n- Fixed several UI issues.\r\n\r\n### Translations\r\n\r\nAdded Chinese (Traditional) and German translations.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\nUpdated Gecko to [155.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_155_0_1_RELEASE) (released Sep 4, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.12.0/Reynard-TrollStore.tipa",
+          "size": 110488683,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.11.1",
+          "buildVersion": "d5f40af",
+          "date": "2026-08-30T13:08:56Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.11.0...0.11.1\r\n\r\nThis is a minor release that addresses issues found in 0.11.0. For the full changelog, see the [0.11.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.11.0).\r\n\r\n### Bug Fixes\r\n- Fixed a regression on some iOS versions where the iPad keyboard shortcuts bar appeared while the keyboard was inactive, obscuring web content at the bottom of the screen.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.11.1/Reynard-TrollStore.tipa",
+          "size": 110099597,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.11.0",
+          "buildVersion": "0bfe06f",
+          "date": "2026-08-30T05:22:57Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.10.1...0.11.0\r\n\r\n### New Features\r\n\r\n- Added a webpage hard reload feature, which you can trigger by long-pressing the reload button in the address bar or with the Shift + Command + R keyboard shortcut (by @Antisophy).\r\n- You can now pull down from the top of a webpage with two fingers on a trackpad to reload the page.\r\n- Added new settings to enable or disable individual browser gestures.\r\n- You can now tap a downloaded file in the Downloads page to preview its contents. Downloaded HTML files can also be opened in a new browser tab.\r\n- Added the ability to pause and resume downloads.\r\n\r\n### Bug Fixes & Improvements\r\n\r\n- Improved add-ons' clipboard and downloads handling, so add-ons that rely on these should now work correctly.\r\n- Improved the responsiveness of back and forward navigation.\r\n- Improved browser startup speed when you have lots of tabs by loading them lazily (by @Meteony).\r\n- Reduced overall resource usage, especially during page scrolling and when a tab is backgrounded.\r\n- Fixed an issue where the GPU process would crash repeatedly when interacting with graphics-heavy websites on A8X devices.\r\n- Fixed a regression where camera, microphone, or location prompts would not take effect and default to deny.\r\n- Fixed an issue where in-progress downloads would stall when the tab they originated from was closed.\r\n- Fixed an issue where the Shift key would remain pressed after being pressed once on a physical keyboard.\r\n- Fixed an issue where right-clicking with a mouse or trackpad would not bring up the webpage's own context menu.\r\n- Fixed occasional crashes when closing multiple tabs in the tab overview with lots of tabs already open.\r\n- Fixed an issue where the area of the web view beneath the bottom toolbar would not respond to touches when the toolbar is collapsed.\r\n- Fixed an issue where the browser would not exit full screen when navigating to a website from history or bookmarks in the sidebar.\r\n- Some tabs no longer occasionally start up with an empty title.\r\n- Fixed numerous UI issues.\r\n\r\n### Translations\r\n\r\nAdded Czech and Polish translations.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\nUpdated Gecko to [154.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_154_0_1_RELEASE) (released Aug 25, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.11.0/Reynard-TrollStore.tipa",
+          "size": 110099038,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.10.1",
+          "buildVersion": "a7e06a6",
+          "date": "2026-08-17T09:20:36Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.10.0...0.10.1\r\n\r\nThis is a minor release that addresses several issues found in 0.10.0. For the complete notes, see the [0.10.0 release note](https://github.com/minh-ton/reynard-browser/releases/tag/0.10.0).\r\n\r\n### Bug Fixes\r\n- Fixed a regression where the menu for selecting files or photos would not appear when uploading files.\r\n- Fixed an issue where keyboard shortcuts using the Shift key would not work on webpages.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.10.1/Reynard-TrollStore.tipa",
+          "size": 107079640,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.10.0",
+          "buildVersion": "cedbaa5",
+          "date": "2026-08-17T00:06:38Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.9.0...0.10.0\r\n\r\n### New Features\r\n- Added mouse, trackpad, and physical keyboard support (with keyboard shortcuts!) on iPadOS 13.4 and later.\r\n- You can now set a wallpaper for the Homepage.\r\n- The toolbars and tab bar now hide and reappear dynamically as you scroll the web content.\r\n- Added more context menus across the toolbar buttons, link previews, and image previews.\r\n- Added a Find in Page feature, accessible from the address bar menu.\r\n- Added Web Share support, so websites can share content through the system share sheet.\r\n\r\n### Bug Fixes & Improvements\r\n- Redesigned the tab bar and toolbar and made animations more responsive.\r\n- Full screen no longer forces landscape, so portrait videos and pages stay in portrait as the web content intends.\r\n- Screen autolock now resumes when full screen media is paused or stopped.\r\n- The browser now uses the highest quality favicon available from a website.\r\n- The navigator identity is now kept consistent with the compatibility user agent.\r\n- Fixed a crash that occurred after an orientation change on iOS 13.\r\n- Fixed a crash that occurred when opening a link in a new tab while in full screen.\r\n- Fixed launch crash on libhooker-based jailbreaks (by @erv5) and on iOS 13.\r\n- Fixed an issue where opening a private tab from the link preview menu would use a non-private session.\r\n- Fixed duplicated homepage tabs being created on startup.\r\n\r\n### Translations\r\n\r\nAdded Japanese translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_153_0_4_RELEASE@c178247](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_153_0_4_RELEASE) (released Aug 11, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.10.0/Reynard-TrollStore.tipa",
+          "size": 107080227,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.0",
+          "buildVersion": "a92d9e8",
+          "date": "2026-07-26T17:28:45Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.8.0...0.9.0\r\n\r\n### New Features\r\n- Added pull-to-refresh gesture.\r\n- You can now tap the status bar to scroll to the top of the webpage.\r\n- Added HTTP-only mode setting.\r\n- Added Enhanced Tracking Protection and Global Privacy Control settings.\r\n- You can now configure the website mode (Request Desktop Website) for each website individually.\r\n- Added the ability to clear the cookies & website data of a website individually.\r\n- Added the ability to hide the recommendations or new updates banner on the homepage.\r\n- Added a top sites list for the search suggestion completion.\r\n\r\n### Bug Fixes & Improvements\r\n- Tabs now persist when they are killed by the OS in the background, and recover automatically when you select them.\r\n- Tabs now show an error message when crashed or killed in the foreground, and are recoverable instead of closing unexpectedly.\r\n- Non-top-level and error visits are no longer present in the history list.\r\n- Tab overview cards no longer jump unexpectedly when long pressing them.\r\n- Fixed a crash that occurred after orientation change when the sidebar is open on iPads.\r\n- Toolbar buttons' touch target size is now increased, making it easier to tap them.\r\n\r\n### Translations\r\n\r\nAdded Russian translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_153_0_RELEASE@f1b6c0f](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_153_0_RELEASE) (released Jul 21, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.9.0/Reynard-TrollStore.tipa",
+          "size": 109166942,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.8.0",
+          "buildVersion": "5cc72d6",
+          "date": "2026-07-19T16:20:41Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.7.0...0.8.0\r\n\r\n### New Features\r\nAdded iCloud OTP and Passwords autofill. \r\n\r\n**Note**: Due to the lack of private entitlements, a few functions will not work as intended:\r\n- OTP codes from Messages will not autofill.\r\n- The OTP autofill chip will be shown as a generic **Passwords** chip on the keyboard. To fill an OTP code from iCloud Passwords, tap the **Passwords** chip, browse to the account requesting the code, and tap its OTP code.\r\n- To bring a Safari-like password autofill experience, Reynard uses a [custom reimplementation](https://github.com/minh-ton/reynard-browser/blob/752ff83bdf3d7a87d08c0298b1bb698acc3b2d62/patches/mobile/shared/modules/geckoview/FormFieldClassifier.sys.mjs.patch) of how Safari classifies login, registration form, and OTP field elements. It covers most cases but does not fully match Safari's accuracy, so false positives may occur.\r\n\r\n### Bug Fixes & Improvements\r\n- Videos and audio inside link previews are now muted.\r\n- The app's language setting now uses the full language reported by iOS.\r\n- Fixed an issue where opening a link preview would cause visited links to lose their purple color.\r\n- Downloading files from some file sharing services now works correctly.\r\n- Fixed the empty selection highlight appearing when deleting long text.\r\n- Fixed an issue where blank spaces would appear or text would be deleted after dictation ends.\r\n- Fixed an issue where videos could not be unpaused using headphones.\r\n- Fixed the media seeking buttons not working on the Lock Screen and in Control Center.\r\n- Prompt elements now appear correctly on add-on popups.\r\n- Fixed an issue where a long add-on list on the address bar menu would flicker while scrolling.\r\n\r\n### Translations\r\n\r\nAdded Simplified Chinese and French translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_152_0_6_RELEASE@27b462b](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_6_RELEASE) (released Jul 14, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.8.0/Reynard-TrollStore.tipa",
+          "size": 108291610,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.7.0",
+          "buildVersion": "22483cf",
+          "date": "2026-07-12T14:26:10Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.6.0...0.7.0\r\n\r\n### New Features\r\n- Website language now follows your device's preferred language by default, and can be configured in the new **Languages** setting.\r\n- You can now swipe left on a tab to close it in the tab overview (by @iCrazeiOS).\r\n- You can now swipe right or left from the screen edges to go back or forward to the previous or next page in your navigation history.\r\n\r\n### Bug Fixes & Improvements\r\n- Swiping the address bar to switch between tabs now feels more responsive (by @iCrazeiOS).\r\n- Improved the smoothness of the tab overview presentation and dismissal animations.\r\n- Fixed an issue where WAV files would not play.\r\n- Fixed an issue where video players would error out or play without sound after browser startup.\r\n- Fixed an issue where text rendered using Canvas2D would not be visible.\r\n- Visited links now correctly display their purple color.\r\n- Fixed several UI issues:\r\n  - The iPadOS 26 window control buttons no longer overlap with the sidebar button.\r\n  - The launch screen now respects iOS Dark Mode instead of always displaying as white (by @iCrazeiOS).\r\n  - Fixed an issue where opening a private tab from a non-private one would show the tab bar even with only one tab open.\r\n  - Fixed an issue where the non-private homepage would show the **Private Browsing** section after restoring from a private tab on startup.\r\n\r\n### Translations\r\nReynard Browser is now open for translations on [Crowdin](https://crowdin.com/project/reynard-browser)!\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_5_RELEASE@ced8f3c](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_5_RELEASE) (released Jul 7, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.7.0/Reynard-TrollStore.tipa",
+          "size": 107824163,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.6.0",
+          "buildVersion": "48b061e",
+          "date": "2026-07-05T11:52:26Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.5.0...0.6.0\r\n\r\n### Bug Fixes & Improvements\r\n- Inactive tabs now use fewer resources.\r\n- Improved browsing performance and lowered CPU and memory usage through newly-implemented optimizations.\r\n- Playback of supported video formats is now handled by the GPU, significantly reducing resource and power usage while making the device less prone to overheating.\r\n- Fixed an issue where enabling JIT on devices without TXM support on iOS 26 would cause websites to crash after a while.\r\n- Fixed an issue where CJK characters were not displayed correctly on some devices.\r\n- Fixed an issue where the Korean input method could not properly join Hangul jamo together.\r\n- Fixed an issue where prompt elements such as <select> and <input> would not activate on tap.\r\n- Fixed an issue where setting a playback speed other than 1.0 would cause videos to stop playing.\r\n- Fixed an issue where closing a tab would not clear the Now Playing info from the Control Center or Lock Screen.\r\n- Fixed an issue where emojis using a zero-width joiner were not deleted properly.\r\n- Fixed an issue where tapping outside a focused text editor would bring up the text editing action menu.\r\n- Fixed an issue where downloaded files could not be located when opened in the Files app on some iOS versions.\r\n- Fixed an issue where the **Open in New Tab** and **Open in Private Tab** actions would not work when link previews are turned off.\r\n- Fixed an issue where the share sheet for the image preview **Share** action was incorrectly placed and sized.\r\n- Fixed an issue where URLs from the library view in compact layout would not open in iPad Slide Over mode.\r\n - Fixed an issue where opening certain UI components, such as the address bar menu or the sidebar, would drop the frame rate on ProMotion devices.\r\n - The iPadOS keyboard shortcut bar is now hidden so it does not obscure web content when the virtual keyboard is hidden.\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_4_RELEASE@d4faced](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_4_RELEASE) (released Jun 30, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.6.0/Reynard-TrollStore.tipa",
+          "size": 107730498,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "jailbroken": [
+        {
+          "version": "0.25.1",
+          "buildVersion": "b23e5be",
+          "date": "2026-12-15T13:57:08Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\r\n\r\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\r\n\r\n### Bug Fixes\r\n\r\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong glyphs on webpages.\r\n- Fixed an issue where iCloud Passwords autofill would enter the password twice on iOS 18 and earlier.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+          "size": 111193083,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.25.0",
+          "buildVersion": "1b0bde3",
+          "date": "2026-12-11T08:51:00Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on iOS 15 - 17.\r\n- Fixed an issue where tabs would occasionally disappear after closing the app on iPhone.\r\n- Fixed an issue where third-party keyboards would switch back to the system keyboard in text fields on iOS 13 and 14 (by @turboegg1145).\r\n- Fixed an issue where the browser would report incorrect or mismatched navigator values in desktop mode or from web workers.\r\n- Fixed an issue where the native fullscreen video player would appear when a website triggered fullscreen on a hidden <video> element.\r\n- Fixed an issue where the audio indicator in the address bar would not show tabs playing audio in the other browsing mode.\r\n- Clearing cookies and website data for a website now clears data for the whole site, including its subdomains.\r\n- Slightly improved the speed of JIT memory preparation on TXM-capable devices.\r\n- Reduced battery usage in the background when JIT is enabled on TXM-capable devices.\r\n\r\n### Engine\r\nUpdated Gecko to [162.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_RELEASE) (released Dec 8, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
+          "size": 111195074,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.24.3",
+          "buildVersion": "7c091b9",
+          "date": "2026-12-06T14:22:22Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
+          "size": 115490665,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.24.2",
+          "buildVersion": "d9ef102",
+          "date": "2026-12-06T05:18:17Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.3...0.24.2\r\n\r\n### Bug Fixes & Improvements\r\n- Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\r\n- Websites now correctly recognize touch as the primary input instead of a mouse, and can detect when a mouse or trackpad is connected.\r\n- Fixed an issue where the app would freeze when switching to JIT-less mode after a JIT enablement error on TXM-capable devices.\r\n- Fixed occasional crashes caused by UIKit auto layout being triggered off the main thread during Gecko's compositor commits.\r\n- Fixed an issue where the GPU process would repeatedly crash when opening websites with WebGL contents on iOS 13 and 14.\r\n- Fixed an issue where server-side redirects to custom URL schemes would show the \"Unknown Protocol\" error page.\r\n- Made several UI fixes and improvements.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_1_RELEASE) (released Dec 2, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard-Jailbroken.ipa",
+          "size": 115489985,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.23.3",
+          "buildVersion": "337bc70",
+          "date": "2026-11-29T10:35:01Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player while scrubbing.\r\n- Fixed an issue where certain video formats, such as AV1, VP8, VP9, 4:4:4, 12-bit, and WebM with transparency, would appear blank in the native full screen video player.\r\n- Fixed a crash on launch on iPadOS 26 and later.\r\n- Fixed a crash when closing tabs on some older iOS versions.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
+          "size": 115523706,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.23.1",
+          "buildVersion": "559d2f4",
+          "date": "2026-11-27T13:11:59Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.1...0.23.1\r\n\r\n### New Features\r\n- You can now open multiple browser windows on iPadOS.\r\n- You can now customize the toolbar by adding more buttons or replacing existing ones.\r\n- Videos now play in the native iOS video player when in full screen, with Picture-in-Picture support for videos that allow it.\r\n- Added more DNS over HTTPS providers, including Quad9 and AdGuard (by @SingularHomology).\r\n\r\n### Bug Fixes & Improvements\r\n- Improved GPU performance significantly by launching the GPU process as foreground, in which iOS does not impose GPU resource limits.\r\n- Improved the reliability of iCloud Passwords autofill when switching between fields on a login form.\r\n- The tab overview, tab bar, and sidebar now respect the Reduce Motion accessibility setting.\r\n- Reordering tabs by dragging them in the tab bar is now easier.\r\n- The media controls on the Lock Screen and in Control Center now show a Live status for livestreams.\r\n- Page rendering is no longer throttled when the device is hot, as this was triggered too often.\r\n- Navigating back or forward is now more reliable, and opening a link from a link preview no longer causes the previous page to reload when going back.\r\n- Fixed an issue where swiping from the screen edges to navigate back or forward would show a stale preview, or show the page before the swipe finished.\r\n- Fixed an issue where the crashed page error would appear even after the page was automatically recovered.\r\n- Fixed an issue where the scrollbar thumb would oscillate while scrolling, jump when dragged, or sit beneath the browser toolbars.\r\n- Fixed an issue where an add-on icon that failed to load would make the address bar menu refresh repeatedly, causing high CPU usage.\r\n- Fixed several UI issues.\r\n\r\n### Translations\r\nAdded Korean translation.\r\n\r\n### Engine\r\nUpdated Gecko to [161.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_161_0_RELEASE) (released Nov 24, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard-Jailbroken.ipa",
+          "size": 115533132,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.22.1",
+          "buildVersion": "2222a37",
+          "date": "2026-11-17T15:55:14Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.22.0...0.22.1\r\n\r\nThis is a minor release that fixes issues found in 0.22.0. For the complete list of changes, see the [0.22.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.22.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where WebRender would occasionally fall back to software rendering when opening a new tab or switching to an existing one.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.1/Reynard-Jailbroken.ipa",
+          "size": 113691187,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.22.0",
+          "buildVersion": "fde6cbf",
+          "date": "2026-11-17T07:43:19Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.21.0...0.22.0\r\n\r\n### New Features\r\n- Online PDF files now open in the mobile PDF viewer instead of the desktop version.\r\n- Links with custom URL schemes can now open in their corresponding apps on your device.\r\n\r\n### Bug Fixes & Improvements\r\n- WebGL content is now rendered using Apple’s Metal graphics API through ANGLE, which can improve performance on some sites.\r\n- Made minor performance optimizations, particularly when the browser is in the background or the device is hot.\r\n- Fixed an issue where add-on update checks would always report that no updates were available.\r\n- Fixed an issue where typing Vietnamese in rich text editors or contenteditable elements could duplicate characters when entering accents or pressing Backspace.\r\n- Fixed an issue where the browser could not connect to any websites when DNS over HTTPS was enabled with Max Protection.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [160.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_160_0_RELEASE) (released Nov 10, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.22.0/Reynard-Jailbroken.ipa",
+          "size": 113691895,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.21.0",
+          "buildVersion": "85a507c",
+          "date": "2026-11-10T11:09:08Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.20.1...0.21.0\r\n\r\n### New Features\r\n\r\n- Added preliminary support for Web MIDI, allowing websites to use your MIDI devices.\r\n- Webpages can now ask you to confirm before leaving, so you don't lose unsaved changes.\r\n- You can now long-press or right-click entries in the Bookmarks and History pages to copy, open in a new tab, edit, or delete them.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [159.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_159_0_1_RELEASE) (released Nov 3, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.21.0/Reynard-Jailbroken.ipa",
+          "size": 111536266,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.20.1",
+          "buildVersion": "219bc31",
+          "date": "2026-11-05T12:23:29Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.20.0...0.20.1\r\n\r\nThis is a minor release that fixes issues found in 0.20.0. For the complete list of changes, see the [0.20.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.20.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where signing in to most websites would fail.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.20.1/Reynard-Jailbroken.ipa",
+          "size": 111510142,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.20.0",
+          "buildVersion": "e81351f",
+          "date": "2026-11-02T09:00:02Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.19.0...0.20.0\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [159.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_159_0_RELEASE) (released Oct 27, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.20.0/Reynard-Jailbroken.ipa",
+          "size": 111503713,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.19.0",
+          "buildVersion": "24a99b7",
+          "date": "2026-10-25T12:56:01Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.18.0...0.19.0\r\n\r\n### New Features\r\n- Added support for game controllers.\r\n- You can now import and export your bookmarks, history, and add-ons:\r\n  - Bookmarks can be imported from and exported to other browsers as an HTML file.\r\n  - History can be imported from Safari or Google Takeout (Chrome), and exported in Safari's format.\r\n  - Add-ons can be imported from and exported to another Reynard install.\r\n\r\n### Bug Fixes & Improvements\r\n- Webpages that fail to load now show an error page explaining what went wrong, with options to try again or go back.\r\n- You can now right-click a Favorite site on the homepage using a pointer device to reveal its context menu.\r\n- Fixed an issue where pull to refresh would occasionally get stuck, with the refresh spinner appearing indefinitely.\r\n- Fixed numerous UI issues.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [158.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_158_0_1_RELEASE) (released Oct 20, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.19.0/Reynard-Jailbroken.ipa",
+          "size": 111188321,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.18.0",
+          "buildVersion": "860bb6f",
+          "date": "2026-10-18T01:21:55Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.17.1...0.18.0\r\n\r\n### New Features\r\n- When a webpage uses a keyboard shortcut that conflicts with one of the app's, the first press now goes to the webpage, and a hint appears in the address bar letting you press the shortcut again to trigger the app's.\r\n\r\n### Improvements\r\n- Scrolling on webpages is now smoother and more accurate.\r\n- Improved audio handling, with better echo cancellation, voice processing, recovery after interruptions, and handling of audio device changes.\r\n\r\n### Bug Fixes\r\n- Fixed an issue where keyboard shortcuts would not be recognized by websites after using Find in Page or a <select> element.\r\n- Fixed an issue where the image preview and its actions would not work on certain images, such as those requiring authentication or in the WebP format.\r\n- Fixed an issue where tapping the status bar to scroll to the top would not scroll completely to the top of the webpage when using the top address bar.\r\n- Fixed an issue where touches on some webpages would land in the wrong place.\r\n- Added small performance improvements and fixed several UI issues.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [158.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_158_0_RELEASE) (released Oct 13, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.18.0/Reynard-Jailbroken.ipa",
+          "size": 109770304,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.17.1",
+          "buildVersion": "c4b79f7",
+          "date": "2026-10-12T06:12:24Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.17.0...0.17.1\r\n\r\nThis is a minor release that fixes issues found in 0.17.0. For the complete list of changes, see the [0.17.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.17.0).\r\n\r\n### Bug Fixes & Improvements\r\n- Text selections outside input fields now offer more actions, such as Look Up, Find Selection, Translate, and Share.\r\n- Fixed a crash when editing in scrollable text fields on iOS 14 and older.\r\n- Fixed an issue where touching the selection handles to drag them would clear the selection in text fields on some webpages.\r\n- Fixed an issue where the caret and text selection would not stay aligned with sticky text while scrolling.\r\n- Fixed an issue where tapping a focused text field or caret would not bring up the edit menu on iOS 17 and later.\r\n- Fixed an issue where images copied from another app would not paste into webpages.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.17.1/Reynard-Jailbroken.ipa",
+          "size": 109263826,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.17.0",
+          "buildVersion": "cd934ca",
+          "date": "2026-10-11T06:01:38Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.16.0...0.17.0\r\n\r\n### Improvements\r\n- The native text input integration has been rewritten from scratch, so typing now feels truly native, supports nearly all iOS text editing behaviors, and is significantly more stable.\r\n\r\n### New Features\r\n- The address bar now automatically focuses for input on new tab pages when using a physical keyboard.\r\n- You can now cycle between tabs using the Ctrl + Tab and Shift + Ctrl + Tab keyboard shortcuts.\r\n\r\n### Bug Fixes\r\n- Fixed an issue where a tab would appear blank after closing another tab in the tab overview.\r\n- Fixed an issue where dragging the iPad floating keyboard or shortcut bar would push the web view upward.\r\n- Fixed an issue where taps would sometimes land in the wrong spot on some iframe elements when the scroll to hide toolbar is enabled.\r\n- Fixed several UI issues.\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [157.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_157_0_1_RELEASE) (released Oct 6, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.17.0/Reynard-Jailbroken.ipa",
+          "size": 109254146,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.16.0",
+          "buildVersion": "63fb54d",
+          "date": "2026-10-04T13:42:17Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.15.0...0.16.0\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the iPad floating keyboard pushed the web view upward.\r\n\r\n### Engine\r\nUpdated Gecko to [157.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_157_0_RELEASE) (released Sep 29, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.16.0/Reynard-Jailbroken.ipa",
+          "size": 109209550,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.15.0",
+          "buildVersion": "a3315eb",
+          "date": "2026-09-27T08:38:17Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.14.1...0.15.0\r\n\r\n### New Features\r\n- Added support for printing a webpage or an online PDF viewed in the browser, accessible as a **Print** option in the share sheet or with the Command + P keyboard shortcut.\r\n- You can now see which tab is playing audio and mute tabs directly from the address bar.\r\n- You can now configure whether Reader Mode is shown automatically for a specific website or for all websites.\r\n- Built-in add-on pages, such as those that provide a custom new tab appearance, can now be set as your new tab page.\r\n- For links that open in a new tab automatically or from the context menu, you can now return to the opener tab using the back button, or by swiping from the left edge of the screen to the right.\r\n\r\n### Bug Fixes & Improvements\r\n- JIT can now be enabled on iPhone 18 Pro and iPhone 18 Pro Max.\r\n- Greatly reduced memory and power usage when the camera is active.\r\n- The Command + W keyboard shortcut now activates the adjacent tab instead of the most recently opened one.\r\n- If you set the last tab to show on startup, the browser now loads its URL immediately instead of after a short delay.\r\n- The list of recently closed tabs now clears when you remove browsing history in the browser settings.\r\n- Fixed a regression where Reader Mode’s serif font would be used as the default serif font for all websites.\r\n- Fixed numerous bugs and improved UI animations.\r\n\r\n### Translations\r\nAdded Vietnamese translation.\r\n\r\n### Engine\r\nUpdated Gecko to [156.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_156_0_1_RELEASE) (released Sep 22, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.15.0/Reynard-Jailbroken.ipa",
+          "size": 108723521,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.14.1",
+          "buildVersion": "9d27b3d",
+          "date": "2026-09-22T01:44:13Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.14.0...0.14.1\r\n\r\nThis is a minor release that fixes issues found in 0.14.0. For the complete list of changes, see the [0.14.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.14.0).\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed a crash when opening Reader Mode settings on some older iOS versions.\r\n- Fixed the system serif font not being looked up correctly on webpages and in Reader Mode.\r\n- Fixed a misleading JIT enablement banner appearing on jailbroken iOS 17.4 and later.\r\n- Fixed media playback not resuming automatically after interruptions such as dictation.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.14.1/Reynard-Jailbroken.ipa",
+          "size": 108503085,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.14.0",
+          "buildVersion": "0019395",
+          "date": "2026-09-20T09:28:05Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.13.1...0.14.0\r\n\r\n### New Features\r\n- Added Reader Mode.\r\n- Added preliminary support for Apple Pencil.\r\n\r\n### Bug Fixes & Improvements\r\n- Improved the reliability of navigation history restoration on startup.\r\n- Fixed taps and the text cursor sometimes landing in the wrong spot on pages with sticky headers or menus.\r\n- Fixed pinned headers, footers, and menus sometimes showing up in the wrong place when the toolbar size changes or during scrolling.\r\n- Fixed pages sometimes settling in the wrong spot after a jump, zoom, or reload, which left part of the page hidden behind the toolbar.\r\n- Fixed an issue where webpages could open with the wrong light or dark appearance on startup when the appearance chosen in Settings differs from the system's.\r\n- Fixed a crash that could occur during audio playback.\r\n\r\n### Engine\r\nUpdated Gecko to [156.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_156_0_RELEASE) (released Sep 15, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.14.0/Reynard-Jailbroken.ipa",
+          "size": 108506406,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.13.1",
+          "buildVersion": "2dbc75e",
+          "date": "2026-09-14T11:34:26Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.13.0...0.13.1\r\n\r\nThis is a minor release that addresses issues found in 0.13.0. For the full changelog, see the [0.13.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.13.0).\r\n\r\n### Bug Fixes & Improvements\r\n- Improved the reliability of text input fields repositioning above the software keyboard when editing.\r\n- Fixed issues with the new toolbar minimizing behavior introduced in 0.13.0, including mistaken taps, misaligned page elements, and out-of-place sticky headers and menus, along with better behavior when resizing or zooming.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.13.1/Reynard-Jailbroken.ipa",
+          "size": 108119337,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.13.0",
+          "buildVersion": "182a287",
+          "date": "2026-09-13T10:17:30Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.12.0...0.13.0\r\n\r\n### New Features\r\n- Added remote debugging support.\r\n- The toolbar now minimizes into a compact strip and expands dynamically as you scroll. You can also enable this minimized mode manually by tapping **Hide Toolbar** in the address bar menu.\r\n\r\n### Bug Fixes & Improvements\r\n- Improved the responsiveness of form control elements.\r\n- Improved the positioning of the webpage text selection menu across different devices.\r\n- Improved how text input fields reposition above the software keyboard when editing.\r\n- Fixed a crash on startup that occurred on some versions of iOS 13 and 14.\r\n- Fixed numerous UI issues.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.13.0/Reynard-Jailbroken.ipa",
+          "size": 108114887,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.12.0",
+          "buildVersion": "9f99073",
+          "date": "2026-09-06T11:24:49Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.11.1...0.12.0\r\n\r\n### New Features\r\n- Added DNS over HTTPS support.\r\n- Added session state restoration, which restores per-page details such as your scroll position, form data, and zoom level on startup or when a tab becomes active again.\r\n\r\n### Bug Fixes & Improvements\r\n- Webpage media now correctly pauses when media from another app starts playing.\r\n- Fixed an issue where the arrow keys would continue to be pressed after releasing the Command key on a physical keyboard.\r\n- Fixed several UI issues.\r\n\r\n### Translations\r\n\r\nAdded Chinese (Traditional) and German translations.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\nUpdated Gecko to [155.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_155_0_1_RELEASE) (released Sep 4, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.12.0/Reynard-Jailbroken.ipa",
+          "size": 110431972,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.11.1",
+          "buildVersion": "d5f40af",
+          "date": "2026-08-30T13:08:56Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.11.0...0.11.1\r\n\r\nThis is a minor release that addresses issues found in 0.11.0. For the full changelog, see the [0.11.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.11.0).\r\n\r\n### Bug Fixes\r\n- Fixed a regression on some iOS versions where the iPad keyboard shortcuts bar appeared while the keyboard was inactive, obscuring web content at the bottom of the screen.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.11.1/Reynard-Jailbroken.ipa",
+          "size": 110042077,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.11.0",
+          "buildVersion": "0bfe06f",
+          "date": "2026-08-30T05:22:57Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.10.1...0.11.0\r\n\r\n### New Features\r\n\r\n- Added a webpage hard reload feature, which you can trigger by long-pressing the reload button in the address bar or with the Shift + Command + R keyboard shortcut (by @Antisophy).\r\n- You can now pull down from the top of a webpage with two fingers on a trackpad to reload the page.\r\n- Added new settings to enable or disable individual browser gestures.\r\n- You can now tap a downloaded file in the Downloads page to preview its contents. Downloaded HTML files can also be opened in a new browser tab.\r\n- Added the ability to pause and resume downloads.\r\n\r\n### Bug Fixes & Improvements\r\n\r\n- Improved add-ons' clipboard and downloads handling, so add-ons that rely on these should now work correctly.\r\n- Improved the responsiveness of back and forward navigation.\r\n- Improved browser startup speed when you have lots of tabs by loading them lazily (by @Meteony).\r\n- Reduced overall resource usage, especially during page scrolling and when a tab is backgrounded.\r\n- Fixed an issue where the GPU process would crash repeatedly when interacting with graphics-heavy websites on A8X devices.\r\n- Fixed a regression where camera, microphone, or location prompts would not take effect and default to deny.\r\n- Fixed an issue where in-progress downloads would stall when the tab they originated from was closed.\r\n- Fixed an issue where the Shift key would remain pressed after being pressed once on a physical keyboard.\r\n- Fixed an issue where right-clicking with a mouse or trackpad would not bring up the webpage's own context menu.\r\n- Fixed occasional crashes when closing multiple tabs in the tab overview with lots of tabs already open.\r\n- Fixed an issue where the area of the web view beneath the bottom toolbar would not respond to touches when the toolbar is collapsed.\r\n- Fixed an issue where the browser would not exit full screen when navigating to a website from history or bookmarks in the sidebar.\r\n- Some tabs no longer occasionally start up with an empty title.\r\n- Fixed numerous UI issues.\r\n\r\n### Translations\r\n\r\nAdded Czech and Polish translations.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\nUpdated Gecko to [154.0.1](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_154_0_1_RELEASE) (released Aug 25, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.11.0/Reynard-Jailbroken.ipa",
+          "size": 110042990,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.10.1",
+          "buildVersion": "a7e06a6",
+          "date": "2026-08-17T09:20:36Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.10.0...0.10.1\r\n\r\nThis is a minor release that addresses several issues found in 0.10.0. For the complete notes, see the [0.10.0 release note](https://github.com/minh-ton/reynard-browser/releases/tag/0.10.0).\r\n\r\n### Bug Fixes\r\n- Fixed a regression where the menu for selecting files or photos would not appear when uploading files.\r\n- Fixed an issue where keyboard shortcuts using the Shift key would not work on webpages.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.10.1/Reynard-Jailbroken.ipa",
+          "size": 107026829,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.10.0",
+          "buildVersion": "cedbaa5",
+          "date": "2026-08-17T00:06:38Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.9.0...0.10.0\r\n\r\n### New Features\r\n- Added mouse, trackpad, and physical keyboard support (with keyboard shortcuts!) on iPadOS 13.4 and later.\r\n- You can now set a wallpaper for the Homepage.\r\n- The toolbars and tab bar now hide and reappear dynamically as you scroll the web content.\r\n- Added more context menus across the toolbar buttons, link previews, and image previews.\r\n- Added a Find in Page feature, accessible from the address bar menu.\r\n- Added Web Share support, so websites can share content through the system share sheet.\r\n\r\n### Bug Fixes & Improvements\r\n- Redesigned the tab bar and toolbar and made animations more responsive.\r\n- Full screen no longer forces landscape, so portrait videos and pages stay in portrait as the web content intends.\r\n- Screen autolock now resumes when full screen media is paused or stopped.\r\n- The browser now uses the highest quality favicon available from a website.\r\n- The navigator identity is now kept consistent with the compatibility user agent.\r\n- Fixed a crash that occurred after an orientation change on iOS 13.\r\n- Fixed a crash that occurred when opening a link in a new tab while in full screen.\r\n- Fixed launch crash on libhooker-based jailbreaks (by @erv5) and on iOS 13.\r\n- Fixed an issue where opening a private tab from the link preview menu would use a non-private session.\r\n- Fixed duplicated homepage tabs being created on startup.\r\n\r\n### Translations\r\n\r\nAdded Japanese translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_153_0_4_RELEASE@c178247](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_153_0_4_RELEASE) (released Aug 11, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.10.0/Reynard-Jailbroken.ipa",
+          "size": 107026609,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.9.0",
+          "buildVersion": "a92d9e8",
+          "date": "2026-07-26T17:28:45Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.8.0...0.9.0\r\n\r\n### New Features\r\n- Added pull-to-refresh gesture.\r\n- You can now tap the status bar to scroll to the top of the webpage.\r\n- Added HTTP-only mode setting.\r\n- Added Enhanced Tracking Protection and Global Privacy Control settings.\r\n- You can now configure the website mode (Request Desktop Website) for each website individually.\r\n- Added the ability to clear the cookies & website data of a website individually.\r\n- Added the ability to hide the recommendations or new updates banner on the homepage.\r\n- Added a top sites list for the search suggestion completion.\r\n\r\n### Bug Fixes & Improvements\r\n- Tabs now persist when they are killed by the OS in the background, and recover automatically when you select them.\r\n- Tabs now show an error message when crashed or killed in the foreground, and are recoverable instead of closing unexpectedly.\r\n- Non-top-level and error visits are no longer present in the history list.\r\n- Tab overview cards no longer jump unexpectedly when long pressing them.\r\n- Fixed a crash that occurred after orientation change when the sidebar is open on iPads.\r\n- Toolbar buttons' touch target size is now increased, making it easier to tap them.\r\n\r\n### Translations\r\n\r\nAdded Russian translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_153_0_RELEASE@f1b6c0f](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_153_0_RELEASE) (released Jul 21, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.9.0/Reynard-Jailbroken.ipa",
+          "size": 109166942,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.8.0",
+          "buildVersion": "5cc72d6",
+          "date": "2026-07-19T16:20:41Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.7.0...0.8.0\r\n\r\n### New Features\r\nAdded iCloud OTP and Passwords autofill. \r\n\r\n**Note**: Due to the lack of private entitlements, a few functions will not work as intended:\r\n- OTP codes from Messages will not autofill.\r\n- The OTP autofill chip will be shown as a generic **Passwords** chip on the keyboard. To fill an OTP code from iCloud Passwords, tap the **Passwords** chip, browse to the account requesting the code, and tap its OTP code.\r\n- To bring a Safari-like password autofill experience, Reynard uses a [custom reimplementation](https://github.com/minh-ton/reynard-browser/blob/752ff83bdf3d7a87d08c0298b1bb698acc3b2d62/patches/mobile/shared/modules/geckoview/FormFieldClassifier.sys.mjs.patch) of how Safari classifies login, registration form, and OTP field elements. It covers most cases but does not fully match Safari's accuracy, so false positives may occur.\r\n\r\n### Bug Fixes & Improvements\r\n- Videos and audio inside link previews are now muted.\r\n- The app's language setting now uses the full language reported by iOS.\r\n- Fixed an issue where opening a link preview would cause visited links to lose their purple color.\r\n- Downloading files from some file sharing services now works correctly.\r\n- Fixed the empty selection highlight appearing when deleting long text.\r\n- Fixed an issue where blank spaces would appear or text would be deleted after dictation ends.\r\n- Fixed an issue where videos could not be unpaused using headphones.\r\n- Fixed the media seeking buttons not working on the Lock Screen and in Control Center.\r\n- Prompt elements now appear correctly on add-on popups.\r\n- Fixed an issue where a long add-on list on the address bar menu would flicker while scrolling.\r\n\r\n### Translations\r\n\r\nAdded Simplified Chinese and French translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_152_0_6_RELEASE@27b462b](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_6_RELEASE) (released Jul 14, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.8.0/Reynard-Jailbroken.ipa",
+          "size": 108291610,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.7.0",
+          "buildVersion": "22483cf",
+          "date": "2026-07-12T14:26:10Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.6.0...0.7.0\r\n\r\n### New Features\r\n- Website language now follows your device's preferred language by default, and can be configured in the new **Languages** setting.\r\n- You can now swipe left on a tab to close it in the tab overview (by @iCrazeiOS).\r\n- You can now swipe right or left from the screen edges to go back or forward to the previous or next page in your navigation history.\r\n\r\n### Bug Fixes & Improvements\r\n- Swiping the address bar to switch between tabs now feels more responsive (by @iCrazeiOS).\r\n- Improved the smoothness of the tab overview presentation and dismissal animations.\r\n- Fixed an issue where WAV files would not play.\r\n- Fixed an issue where video players would error out or play without sound after browser startup.\r\n- Fixed an issue where text rendered using Canvas2D would not be visible.\r\n- Visited links now correctly display their purple color.\r\n- Fixed several UI issues:\r\n  - The iPadOS 26 window control buttons no longer overlap with the sidebar button.\r\n  - The launch screen now respects iOS Dark Mode instead of always displaying as white (by @iCrazeiOS).\r\n  - Fixed an issue where opening a private tab from a non-private one would show the tab bar even with only one tab open.\r\n  - Fixed an issue where the non-private homepage would show the **Private Browsing** section after restoring from a private tab on startup.\r\n\r\n### Translations\r\nReynard Browser is now open for translations on [Crowdin](https://crowdin.com/project/reynard-browser)!\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_5_RELEASE@ced8f3c](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_5_RELEASE) (released Jul 7, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.7.0/Reynard-Jailbroken.ipa",
+          "size": 107824163,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "0.6.0",
+          "buildVersion": "48b061e",
+          "date": "2026-07-05T11:52:26Z",
+          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.5.0...0.6.0\r\n\r\n### Bug Fixes & Improvements\r\n- Inactive tabs now use fewer resources.\r\n- Improved browsing performance and lowered CPU and memory usage through newly-implemented optimizations.\r\n- Playback of supported video formats is now handled by the GPU, significantly reducing resource and power usage while making the device less prone to overheating.\r\n- Fixed an issue where enabling JIT on devices without TXM support on iOS 26 would cause websites to crash after a while.\r\n- Fixed an issue where CJK characters were not displayed correctly on some devices.\r\n- Fixed an issue where the Korean input method could not properly join Hangul jamo together.\r\n- Fixed an issue where prompt elements such as <select> and <input> would not activate on tap.\r\n- Fixed an issue where setting a playback speed other than 1.0 would cause videos to stop playing.\r\n- Fixed an issue where closing a tab would not clear the Now Playing info from the Control Center or Lock Screen.\r\n- Fixed an issue where emojis using a zero-width joiner were not deleted properly.\r\n- Fixed an issue where tapping outside a focused text editor would bring up the text editing action menu.\r\n- Fixed an issue where downloaded files could not be located when opened in the Files app on some iOS versions.\r\n- Fixed an issue where the **Open in New Tab** and **Open in Private Tab** actions would not work when link previews are turned off.\r\n- Fixed an issue where the share sheet for the image preview **Share** action was incorrectly placed and sized.\r\n- Fixed an issue where URLs from the library view in compact layout would not open in iPad Slide Over mode.\r\n - Fixed an issue where opening certain UI components, such as the address bar menu or the sidebar, would drop the frame rate on ProMotion devices.\r\n - The iPadOS keyboard shortcut bar is now hidden so it does not obscure web content when the virtual keyboard is hidden.\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_4_RELEASE@d4faced](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_4_RELEASE) (released Jun 30, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.6.0/Reynard-Jailbroken.ipa",
+          "size": 107730498,
+          "minOSVersion": "13.0"
         }
       ]
     }
