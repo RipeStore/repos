@@ -39,6 +39,15 @@
       },
       "versions": [
         {
+          "version": "0.26.0",
+          "buildVersion": "a61e151",
+          "date": "2026-12-22T14:22:55Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.26.0\r\n\r\n### New Features\r\n- You can now share any text to the browser from the share sheet, which opens it as a link or a search in a new tab.\r\n\r\n### Bug Fixes & Improvements\r\n- Significantly improved JIT performance on TXM-capable devices on iOS 26+ (by @maksym-chubatyuk).\r\n- The tab overview, tab bar, toolbar, and Homepage are now faster and smoother, with improved animations.\r\n- Swiping between pages and pulling to refresh are now easier.\r\n- Fixed an issue where pressing Enter or Backspace on a physical keyboard would sometimes register twice on some text editors.\r\n- Fixed an issue where saved passwords would sometimes not show up in autofill suggestions for email fields on login forms.\r\n- Fixed an issue where webpages would not fill the window when moved to a screen with a different scale (by @hcbarry).\r\n\r\n### Engine\r\nUpdated Gecko to [162.0.2](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_2_RELEASE) (released Dec 21, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
+          "size": 111340787,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "0.25.1",
           "buildVersion": "b23e5be",
           "date": "2026-12-15T13:57:08Z",
@@ -298,18 +307,18 @@
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.7.0/Reynard.ipa",
           "size": 107799870,
           "minOSVersion": "17.4"
-        },
-        {
-          "version": "0.6.0",
-          "buildVersion": "48b061e",
-          "date": "2026-07-05T11:52:26Z",
-          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.5.0...0.6.0\r\n\r\n### Bug Fixes & Improvements\r\n- Inactive tabs now use fewer resources.\r\n- Improved browsing performance and lowered CPU and memory usage through newly-implemented optimizations.\r\n- Playback of supported video formats is now handled by the GPU, significantly reducing resource and power usage while making the device less prone to overheating.\r\n- Fixed an issue where enabling JIT on devices without TXM support on iOS 26 would cause websites to crash after a while.\r\n- Fixed an issue where CJK characters were not displayed correctly on some devices.\r\n- Fixed an issue where the Korean input method could not properly join Hangul jamo together.\r\n- Fixed an issue where prompt elements such as <select> and <input> would not activate on tap.\r\n- Fixed an issue where setting a playback speed other than 1.0 would cause videos to stop playing.\r\n- Fixed an issue where closing a tab would not clear the Now Playing info from the Control Center or Lock Screen.\r\n- Fixed an issue where emojis using a zero-width joiner were not deleted properly.\r\n- Fixed an issue where tapping outside a focused text editor would bring up the text editing action menu.\r\n- Fixed an issue where downloaded files could not be located when opened in the Files app on some iOS versions.\r\n- Fixed an issue where the **Open in New Tab** and **Open in Private Tab** actions would not work when link previews are turned off.\r\n- Fixed an issue where the share sheet for the image preview **Share** action was incorrectly placed and sized.\r\n- Fixed an issue where URLs from the library view in compact layout would not open in iPad Slide Over mode.\r\n - Fixed an issue where opening certain UI components, such as the address bar menu or the sidebar, would drop the frame rate on ProMotion devices.\r\n - The iPadOS keyboard shortcut bar is now hidden so it does not obscure web content when the virtual keyboard is hidden.\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_4_RELEASE@d4faced](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_4_RELEASE) (released Jun 30, 2026).",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.6.0/Reynard.ipa",
-          "size": 107707077,
-          "minOSVersion": "17.4"
         }
       ],
       "trollstore": [
+        {
+          "version": "0.26.0",
+          "buildVersion": "a61e151",
+          "date": "2026-12-22T14:22:55Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.26.0\r\n\r\n### New Features\r\n- You can now share any text to the browser from the share sheet, which opens it as a link or a search in a new tab.\r\n\r\n### Bug Fixes & Improvements\r\n- Significantly improved JIT performance on TXM-capable devices on iOS 26+ (by @maksym-chubatyuk).\r\n- The tab overview, tab bar, toolbar, and Homepage are now faster and smoother, with improved animations.\r\n- Swiping between pages and pulling to refresh are now easier.\r\n- Fixed an issue where pressing Enter or Backspace on a physical keyboard would sometimes register twice on some text editors.\r\n- Fixed an issue where saved passwords would sometimes not show up in autofill suggestions for email fields on login forms.\r\n- Fixed an issue where webpages would not fill the window when moved to a screen with a different scale (by @hcbarry).\r\n\r\n### Engine\r\nUpdated Gecko to [162.0.2](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_2_RELEASE) (released Dec 21, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-TrollStore.tipa",
+          "size": 111444893,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "0.25.1",
           "buildVersion": "b23e5be",
@@ -570,18 +579,18 @@
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.7.0/Reynard-TrollStore.tipa",
           "size": 107824163,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.6.0",
-          "buildVersion": "48b061e",
-          "date": "2026-07-05T11:52:26Z",
-          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.5.0...0.6.0\r\n\r\n### Bug Fixes & Improvements\r\n- Inactive tabs now use fewer resources.\r\n- Improved browsing performance and lowered CPU and memory usage through newly-implemented optimizations.\r\n- Playback of supported video formats is now handled by the GPU, significantly reducing resource and power usage while making the device less prone to overheating.\r\n- Fixed an issue where enabling JIT on devices without TXM support on iOS 26 would cause websites to crash after a while.\r\n- Fixed an issue where CJK characters were not displayed correctly on some devices.\r\n- Fixed an issue where the Korean input method could not properly join Hangul jamo together.\r\n- Fixed an issue where prompt elements such as <select> and <input> would not activate on tap.\r\n- Fixed an issue where setting a playback speed other than 1.0 would cause videos to stop playing.\r\n- Fixed an issue where closing a tab would not clear the Now Playing info from the Control Center or Lock Screen.\r\n- Fixed an issue where emojis using a zero-width joiner were not deleted properly.\r\n- Fixed an issue where tapping outside a focused text editor would bring up the text editing action menu.\r\n- Fixed an issue where downloaded files could not be located when opened in the Files app on some iOS versions.\r\n- Fixed an issue where the **Open in New Tab** and **Open in Private Tab** actions would not work when link previews are turned off.\r\n- Fixed an issue where the share sheet for the image preview **Share** action was incorrectly placed and sized.\r\n- Fixed an issue where URLs from the library view in compact layout would not open in iPad Slide Over mode.\r\n - Fixed an issue where opening certain UI components, such as the address bar menu or the sidebar, would drop the frame rate on ProMotion devices.\r\n - The iPadOS keyboard shortcut bar is now hidden so it does not obscure web content when the virtual keyboard is hidden.\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_4_RELEASE@d4faced](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_4_RELEASE) (released Jun 30, 2026).",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.6.0/Reynard-TrollStore.tipa",
-          "size": 107730498,
-          "minOSVersion": "14.0"
         }
       ],
       "jailbroken": [
+        {
+          "version": "0.26.0",
+          "buildVersion": "a61e151",
+          "date": "2026-12-22T14:22:55Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.26.0\r\n\r\n### New Features\r\n- You can now share any text to the browser from the share sheet, which opens it as a link or a search in a new tab.\r\n\r\n### Bug Fixes & Improvements\r\n- Significantly improved JIT performance on TXM-capable devices on iOS 26+ (by @maksym-chubatyuk).\r\n- The tab overview, tab bar, toolbar, and Homepage are now faster and smoother, with improved animations.\r\n- Swiping between pages and pulling to refresh are now easier.\r\n- Fixed an issue where pressing Enter or Backspace on a physical keyboard would sometimes register twice on some text editors.\r\n- Fixed an issue where saved passwords would sometimes not show up in autofill suggestions for email fields on login forms.\r\n- Fixed an issue where webpages would not fill the window when moved to a screen with a different scale (by @hcbarry).\r\n\r\n### Engine\r\nUpdated Gecko to [162.0.2](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_2_RELEASE) (released Dec 21, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-Jailbroken.ipa",
+          "size": 111399222,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "0.25.1",
           "buildVersion": "b23e5be",
@@ -841,15 +850,6 @@
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.6.0...0.7.0\r\n\r\n### New Features\r\n- Website language now follows your device's preferred language by default, and can be configured in the new **Languages** setting.\r\n- You can now swipe left on a tab to close it in the tab overview (by @iCrazeiOS).\r\n- You can now swipe right or left from the screen edges to go back or forward to the previous or next page in your navigation history.\r\n\r\n### Bug Fixes & Improvements\r\n- Swiping the address bar to switch between tabs now feels more responsive (by @iCrazeiOS).\r\n- Improved the smoothness of the tab overview presentation and dismissal animations.\r\n- Fixed an issue where WAV files would not play.\r\n- Fixed an issue where video players would error out or play without sound after browser startup.\r\n- Fixed an issue where text rendered using Canvas2D would not be visible.\r\n- Visited links now correctly display their purple color.\r\n- Fixed several UI issues:\r\n  - The iPadOS 26 window control buttons no longer overlap with the sidebar button.\r\n  - The launch screen now respects iOS Dark Mode instead of always displaying as white (by @iCrazeiOS).\r\n  - Fixed an issue where opening a private tab from a non-private one would show the tab bar even with only one tab open.\r\n  - Fixed an issue where the non-private homepage would show the **Private Browsing** section after restoring from a private tab on startup.\r\n\r\n### Translations\r\nReynard Browser is now open for translations on [Crowdin](https://crowdin.com/project/reynard-browser)!\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_5_RELEASE@ced8f3c](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_5_RELEASE) (released Jul 7, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.7.0/Reynard-Jailbroken.ipa",
           "size": 107824163,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "0.6.0",
-          "buildVersion": "48b061e",
-          "date": "2026-07-05T11:52:26Z",
-          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.5.0...0.6.0\r\n\r\n### Bug Fixes & Improvements\r\n- Inactive tabs now use fewer resources.\r\n- Improved browsing performance and lowered CPU and memory usage through newly-implemented optimizations.\r\n- Playback of supported video formats is now handled by the GPU, significantly reducing resource and power usage while making the device less prone to overheating.\r\n- Fixed an issue where enabling JIT on devices without TXM support on iOS 26 would cause websites to crash after a while.\r\n- Fixed an issue where CJK characters were not displayed correctly on some devices.\r\n- Fixed an issue where the Korean input method could not properly join Hangul jamo together.\r\n- Fixed an issue where prompt elements such as <select> and <input> would not activate on tap.\r\n- Fixed an issue where setting a playback speed other than 1.0 would cause videos to stop playing.\r\n- Fixed an issue where closing a tab would not clear the Now Playing info from the Control Center or Lock Screen.\r\n- Fixed an issue where emojis using a zero-width joiner were not deleted properly.\r\n- Fixed an issue where tapping outside a focused text editor would bring up the text editing action menu.\r\n- Fixed an issue where downloaded files could not be located when opened in the Files app on some iOS versions.\r\n- Fixed an issue where the **Open in New Tab** and **Open in Private Tab** actions would not work when link previews are turned off.\r\n- Fixed an issue where the share sheet for the image preview **Share** action was incorrectly placed and sized.\r\n- Fixed an issue where URLs from the library view in compact layout would not open in iPad Slide Over mode.\r\n - Fixed an issue where opening certain UI components, such as the address bar menu or the sidebar, would drop the frame rate on ProMotion devices.\r\n - The iPadOS keyboard shortcut bar is now hidden so it does not obscure web content when the virtual keyboard is hidden.\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_4_RELEASE@d4faced](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_4_RELEASE) (released Jun 30, 2026).",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.6.0/Reynard-Jailbroken.ipa",
-          "size": 107730498,
           "minOSVersion": "13.0"
         }
       ]
