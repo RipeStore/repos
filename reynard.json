@@ -39,6 +39,15 @@
       },
       "versions": [
         {
+          "version": "0.26.1",
+          "buildVersion": "53bdb20",
+          "date": "2026-12-23T18:35:48Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.26.0...0.26.1\r\n\r\nThis is a minor release that fixes issues found in 0.26.0. For the complete list of changes, see the [0.26.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where tabs would freeze or show blank content after closing another tab from the tab overview.\r\n- Fixed an issue where some fixed or sticky elements would lag behind the toolbar animation.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
+          "size": 111415080,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "0.26.0",
           "buildVersion": "a61e151",
           "date": "2026-12-22T14:22:55Z",
@@ -298,18 +307,18 @@
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.8.0/Reynard.ipa",
           "size": 108266929,
           "minOSVersion": "17.4"
-        },
-        {
-          "version": "0.7.0",
-          "buildVersion": "22483cf",
-          "date": "2026-07-12T14:26:10Z",
-          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.6.0...0.7.0\r\n\r\n### New Features\r\n- Website language now follows your device's preferred language by default, and can be configured in the new **Languages** setting.\r\n- You can now swipe left on a tab to close it in the tab overview (by @iCrazeiOS).\r\n- You can now swipe right or left from the screen edges to go back or forward to the previous or next page in your navigation history.\r\n\r\n### Bug Fixes & Improvements\r\n- Swiping the address bar to switch between tabs now feels more responsive (by @iCrazeiOS).\r\n- Improved the smoothness of the tab overview presentation and dismissal animations.\r\n- Fixed an issue where WAV files would not play.\r\n- Fixed an issue where video players would error out or play without sound after browser startup.\r\n- Fixed an issue where text rendered using Canvas2D would not be visible.\r\n- Visited links now correctly display their purple color.\r\n- Fixed several UI issues:\r\n  - The iPadOS 26 window control buttons no longer overlap with the sidebar button.\r\n  - The launch screen now respects iOS Dark Mode instead of always displaying as white (by @iCrazeiOS).\r\n  - Fixed an issue where opening a private tab from a non-private one would show the tab bar even with only one tab open.\r\n  - Fixed an issue where the non-private homepage would show the **Private Browsing** section after restoring from a private tab on startup.\r\n\r\n### Translations\r\nReynard Browser is now open for translations on [Crowdin](https://crowdin.com/project/reynard-browser)!\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_5_RELEASE@ced8f3c](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_5_RELEASE) (released Jul 7, 2026).",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.7.0/Reynard.ipa",
-          "size": 107799870,
-          "minOSVersion": "17.4"
         }
       ],
       "trollstore": [
+        {
+          "version": "0.26.1",
+          "buildVersion": "53bdb20",
+          "date": "2026-12-23T18:35:48Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.26.0...0.26.1\r\n\r\nThis is a minor release that fixes issues found in 0.26.0. For the complete list of changes, see the [0.26.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where tabs would freeze or show blank content after closing another tab from the tab overview.\r\n- Fixed an issue where some fixed or sticky elements would lag behind the toolbar animation.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-TrollStore.tipa",
+          "size": 111520956,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "0.26.0",
           "buildVersion": "a61e151",
@@ -570,18 +579,18 @@
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.8.0/Reynard-TrollStore.tipa",
           "size": 108291610,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.7.0",
-          "buildVersion": "22483cf",
-          "date": "2026-07-12T14:26:10Z",
-          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.6.0...0.7.0\r\n\r\n### New Features\r\n- Website language now follows your device's preferred language by default, and can be configured in the new **Languages** setting.\r\n- You can now swipe left on a tab to close it in the tab overview (by @iCrazeiOS).\r\n- You can now swipe right or left from the screen edges to go back or forward to the previous or next page in your navigation history.\r\n\r\n### Bug Fixes & Improvements\r\n- Swiping the address bar to switch between tabs now feels more responsive (by @iCrazeiOS).\r\n- Improved the smoothness of the tab overview presentation and dismissal animations.\r\n- Fixed an issue where WAV files would not play.\r\n- Fixed an issue where video players would error out or play without sound after browser startup.\r\n- Fixed an issue where text rendered using Canvas2D would not be visible.\r\n- Visited links now correctly display their purple color.\r\n- Fixed several UI issues:\r\n  - The iPadOS 26 window control buttons no longer overlap with the sidebar button.\r\n  - The launch screen now respects iOS Dark Mode instead of always displaying as white (by @iCrazeiOS).\r\n  - Fixed an issue where opening a private tab from a non-private one would show the tab bar even with only one tab open.\r\n  - Fixed an issue where the non-private homepage would show the **Private Browsing** section after restoring from a private tab on startup.\r\n\r\n### Translations\r\nReynard Browser is now open for translations on [Crowdin](https://crowdin.com/project/reynard-browser)!\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_5_RELEASE@ced8f3c](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_5_RELEASE) (released Jul 7, 2026).",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.7.0/Reynard-TrollStore.tipa",
-          "size": 107824163,
-          "minOSVersion": "14.0"
         }
       ],
       "jailbroken": [
+        {
+          "version": "0.26.1",
+          "buildVersion": "53bdb20",
+          "date": "2026-12-23T18:35:48Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.26.0...0.26.1\r\n\r\nThis is a minor release that fixes issues found in 0.26.0. For the complete list of changes, see the [0.26.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where tabs would freeze or show blank content after closing another tab from the tab overview.\r\n- Fixed an issue where some fixed or sticky elements would lag behind the toolbar animation.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
+          "size": 111471940,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "0.26.0",
           "buildVersion": "a61e151",
@@ -841,15 +850,6 @@
           "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.7.0...0.8.0\r\n\r\n### New Features\r\nAdded iCloud OTP and Passwords autofill. \r\n\r\n**Note**: Due to the lack of private entitlements, a few functions will not work as intended:\r\n- OTP codes from Messages will not autofill.\r\n- The OTP autofill chip will be shown as a generic **Passwords** chip on the keyboard. To fill an OTP code from iCloud Passwords, tap the **Passwords** chip, browse to the account requesting the code, and tap its OTP code.\r\n- To bring a Safari-like password autofill experience, Reynard uses a [custom reimplementation](https://github.com/minh-ton/reynard-browser/blob/752ff83bdf3d7a87d08c0298b1bb698acc3b2d62/patches/mobile/shared/modules/geckoview/FormFieldClassifier.sys.mjs.patch) of how Safari classifies login, registration form, and OTP field elements. It covers most cases but does not fully match Safari's accuracy, so false positives may occur.\r\n\r\n### Bug Fixes & Improvements\r\n- Videos and audio inside link previews are now muted.\r\n- The app's language setting now uses the full language reported by iOS.\r\n- Fixed an issue where opening a link preview would cause visited links to lose their purple color.\r\n- Downloading files from some file sharing services now works correctly.\r\n- Fixed the empty selection highlight appearing when deleting long text.\r\n- Fixed an issue where blank spaces would appear or text would be deleted after dictation ends.\r\n- Fixed an issue where videos could not be unpaused using headphones.\r\n- Fixed the media seeking buttons not working on the Lock Screen and in Control Center.\r\n- Prompt elements now appear correctly on add-on popups.\r\n- Fixed an issue where a long add-on list on the address bar menu would flicker while scrolling.\r\n\r\n### Translations\r\n\r\nAdded Simplified Chinese and French translation.\r\n\r\nIf you want to translate the project into your language or improve existing translations, feel free to contribute to the [Crowdin](https://crowdin.com/project/reynard-browser) project!\r\n\r\n### Engine\r\n\r\nUpdated Gecko to [FIREFOX_152_0_6_RELEASE@27b462b](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_6_RELEASE) (released Jul 14, 2026).",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.8.0/Reynard-Jailbroken.ipa",
           "size": 108291610,
-          "minOSVersion": "13.0"
-        },
-        {
-          "version": "0.7.0",
-          "buildVersion": "22483cf",
-          "date": "2026-07-12T14:26:10Z",
-          "localizedDescription": "## Changes\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.6.0...0.7.0\r\n\r\n### New Features\r\n- Website language now follows your device's preferred language by default, and can be configured in the new **Languages** setting.\r\n- You can now swipe left on a tab to close it in the tab overview (by @iCrazeiOS).\r\n- You can now swipe right or left from the screen edges to go back or forward to the previous or next page in your navigation history.\r\n\r\n### Bug Fixes & Improvements\r\n- Swiping the address bar to switch between tabs now feels more responsive (by @iCrazeiOS).\r\n- Improved the smoothness of the tab overview presentation and dismissal animations.\r\n- Fixed an issue where WAV files would not play.\r\n- Fixed an issue where video players would error out or play without sound after browser startup.\r\n- Fixed an issue where text rendered using Canvas2D would not be visible.\r\n- Visited links now correctly display their purple color.\r\n- Fixed several UI issues:\r\n  - The iPadOS 26 window control buttons no longer overlap with the sidebar button.\r\n  - The launch screen now respects iOS Dark Mode instead of always displaying as white (by @iCrazeiOS).\r\n  - Fixed an issue where opening a private tab from a non-private one would show the tab bar even with only one tab open.\r\n  - Fixed an issue where the non-private homepage would show the **Private Browsing** section after restoring from a private tab on startup.\r\n\r\n### Translations\r\nReynard Browser is now open for translations on [Crowdin](https://crowdin.com/project/reynard-browser)!\r\n\r\n### Engine\r\n- Updated Gecko to [FIREFOX_152_0_5_RELEASE@ced8f3c](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_152_0_5_RELEASE) (released Jul 7, 2026).",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.7.0/Reynard-Jailbroken.ipa",
-          "size": 107824163,
           "minOSVersion": "13.0"
         }
       ]
