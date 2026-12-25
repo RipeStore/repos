@@ -5,7 +5,7 @@
     {
       "bundleIdentifier": "eu.pokemmo.client",
       "developerName": "PokeMMO",
-      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835",
+      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
       "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
       "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
       "name": "PokeMMO",
@@ -16,10 +16,10 @@
         "https://pokemmo.com/build/images/screenshot/e.ed0aa85b.png",
         "https://pokemmo.com/build/images/screenshot/a.debf11f5.png"
       ],
-      "size": 134704421,
+      "size": 138245026,
       "tintColor": "73ACE2",
-      "version": "35835",
-      "versionDate": "2026-12-16T06:48:15+00:00"
+      "version": "36321",
+      "versionDate": "2026-12-25T06:09:13+00:00"
     }
   ]
 }
