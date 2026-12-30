@@ -1,0 +1,775 @@
+{
+  "name": "Mangayomi",
+  "identifier": "com.kodjodevf.mangayomi",
+  "headerURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/headers/source_header_default.webp",
+  "website": "https://github.com/kodjodevf/mangayomi",
+  "iconURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/icons/icon_default.webp",
+  "subtitle": "An experience like no other.",
+  "description": "This is the official source for Mangayomi.\n\nFor full details, check the GitHub repository:\nhttps://github.com/kodjodevf/mangayomi",
+  "tintColor": "EF4444",
+  "apps": [
+    {
+      "beta": false,
+      "name": "Mangayomi",
+      "bundleIdentifier": "com.kodjodevf.mangayomi",
+      "developerName": "Moustapha Kodjo Amadou",
+      "subtitle": "Read manga, novels, and watch anime",
+      "version": "0.9.97",
+      "versionDate": "2026-11-20T16:02:26Z",
+      "versionDescription": "What's Changed\n* fix(sync): one row over a limit no longer stops every sync by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1168\n* fix(app): keep open pages when the lock screen comes and goes by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1172\n* fix(library): the extension filter offers every extension again by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1173\n* fix(linux): a failed Discord connection no longer crashes the app by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1175\n* fix(sync•server): \"pair\" opens pairing again by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1177\n* fix(desktop): the window no longer comes back fullscreen by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1178\n* fix(reader): the next page is ready before it is turned to by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1185\n* fix(linux): the reader no longer freezes the app opening under Wayland by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1186\n* perf: no blocking file access on the UI thread, and \"Reduce Motion\" support by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1189\n* feat: show which chapters are missing, and warn before skipping them by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1190\n* fix: pages no longer run under the system's navigation bar by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1191\n* fix: extensions of a removed repository no longer stay listed by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1192\n\n\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.96...v0.9.97",
+      "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.97/Mangayomi-v0.9.97-ios.ipa",
+      "localizedDescription": "Mangayomi is an open-source Flutter app for reading manga, novels, and watching anime across multiple platforms.",
+      "iconURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/icons/icon_default.webp",
+      "tintColor": "EF4444",
+      "category": "entertainment",
+      "size": 117353742,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/screenshots/image_0_default.webp",
+        "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/screenshots/image_1_default.webp",
+        "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/screenshots/image_2_default.webp"
+      ],
+      "versions": [
+        {
+          "version": "0.9.97",
+          "date": "2026-11-20T16:02:26Z",
+          "localizedDescription": "What's Changed\n* fix(sync): one row over a limit no longer stops every sync by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1168\n* fix(app): keep open pages when the lock screen comes and goes by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1172\n* fix(library): the extension filter offers every extension again by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1173\n* fix(linux): a failed Discord connection no longer crashes the app by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1175\n* fix(sync•server): \"pair\" opens pairing again by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1177\n* fix(desktop): the window no longer comes back fullscreen by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1178\n* fix(reader): the next page is ready before it is turned to by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1185\n* fix(linux): the reader no longer freezes the app opening under Wayland by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1186\n* perf: no blocking file access on the UI thread, and \"Reduce Motion\" support by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1189\n* feat: show which chapters are missing, and warn before skipping them by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1190\n* fix: pages no longer run under the system's navigation bar by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1191\n* fix: extensions of a removed repository no longer stay listed by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1192\n\n\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.96...v0.9.97",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.97/Mangayomi-v0.9.97-ios.ipa",
+          "size": 117353742
+        },
+        {
+          "version": "0.9.96",
+          "date": "2026-11-14T17:16:59Z",
+          "localizedDescription": "What's Changed\r\n* fix(appearance): bring back the app•wide Google Fonts picker by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1127\r\n* fix: make the genre chip's searches work, in the source and the library by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1129\r\n* fix(library) select between option by @Lukas•DS in https://github.com/kodjodevf/mangayomi/pull/1131\r\n* fix(js): send PUT, DELETE and PATCH from the extension client by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1132\r\n* fix(migrate): search a few sources at a time and open the dialog at once by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1141\r\n* fix(sync): persist since and lastSync in one awaited write by @sergwei in https://github.com/kodjodevf/mangayomi/pull/1146\r\n* fix(filters): skip malformed filter options instead of dropping the list by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1150\r\n* feat(library): reopen on the last category, and keep the last row clear of the floating bar by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1122\r\n* chore: move to Flutter 3.50 and material_ui by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1154\r\n* fix(mass•migration): give long titles and the migrate choice room on phones by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1153\r\n* fix(library): hide continue•reading button when caught up by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1155\r\n* feat(detail): long press the In library heart to edit categories by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1160\r\n* fix(chapters): show a swiped chapter as read at once by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1159\r\n* fix(downloads): queue order, pause/resume, and move to top/bottom by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1156\r\n* fix(reader): delete a read download once the reader closes by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1157\r\n* Sync between devices, and a standalone sync server by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1158\r\n* feat(library): option to hide the active filter chips by @itsyaba in https://github.com/kodjodevf/mangayomi/pull/1162\r\n\r\nNew Contributors\r\n* @sergwei made their first contribution in https://github.com/kodjodevf/mangayomi/pull/1146\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.95...v0.9.96",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.96/Mangayomi-v0.9.96-ios.ipa",
+          "size": 117340839
+        },
+        {
+          "version": "0.9.95",
+          "date": "2026-11-01T15:17:25Z",
+          "localizedDescription": "Why 0.9.95 and not 1.0.0?\r\n\r\nThis release has almost everything planned for 1.0.0: a new design, a rebuilt player and hundreds of fixes. But so much has changed that it needs testing on more devices and libraries than we can cover ourselves.\r\n\r\nSo 0.9.95 is the last step before 1.0.0. The goal now is stability, not new features. If something breaks or looks wrong, please [open an issue](https://github.com/kodjodevf/mangayomi/issues) with your device and app version. 1.0.0 will come once this version has proven solid.\r\n\r\nHighlights\r\n\r\n* **Shiori, a new design for the whole app:** every screen has been redrawn on one design system, with new navigation, transitions and an ergonomic pass throughout (1077).\r\n* **A rebuilt video player:** new controls on phone, desktop and TV, plus video filters, audio delay, and volume, brightness and fit kept between episodes.\r\n* **A tracker with no account:** follow your status, progress, score and dates on the device alone (1121).\r\n* **Work that keeps going on Android:** downloads, library updates, restores and syncs continue in the background, under one notification (1092).\r\n* **More control over downloads and updates:** download ahead while reading, download new chapters automatically, and choose which series a library update skips (1091).\r\n\r\n**Before updating:** this is a large release that also touches how your library is stored, so make a backup first (More > Backup and restore).\r\n\r\nReader\r\n\r\n* Zoom with Ctrl (⌘ on macOS) and the mouse wheel; the wheel alone moves a zoomed page.\r\n* With \"Navigate to pan\" on, tall pages are read row by row before the page turns.\r\n* Split tall images into slices in webtoon mode.\r\n* Choose which chapters next and previous skip: read, filtered or duplicate.\r\n* Rebind the reader's keyboard shortcuts.\r\n* Separate icons for crop borders on and off.\r\n* Pages and zooms follow your finger more closely, and the webtoon strip glides after a fling.\r\n* Decoded images now have a memory limit, so long chapters no longer keep growing in memory.\r\n* Fixed: lost decoded pages for the next chapter when closing the reader, and chapter list rows with a scanlator failing to lay out.\r\n\r\nVideo player\r\n\r\n* New controls on phone, desktop and TV, with episodes reachable from the top bar and lock and skip under the timeline on mobile.\r\n* **Video filters:** brightness, contrast, saturation, gamma and hue, kept for the next episodes. Gamma is hidden where the video output cannot apply it.\r\n* **Audio delay:** from •5 to +5 seconds.\r\n* Remember volume and brightness between episodes, and keep the fit from one episode to the next.\r\n* New \"Turn subtitles on\" switch, so episodes can start without subtitles.\r\n* \"Use my subtitle style\" now really gives the default style back when turned off.\r\n* VAAPI and VDPAU hardware decoding on Linux.\r\n* Rebind the player's keyboard shortcuts.\r\n* Fixed: a freeze in the player's event handling, crashes when chapter marks change, previous and next buttons on mobile, and controls under the camera cutout in landscape.\r\n\r\nLibrary and browsing\r\n\r\n* Swipe sideways to switch between Manga, Anime and Novels, in the library and in Browse.\r\n* Select everything between two entries, in the library and in chapter lists.\r\n* Skip completed series, series with unread chapters or series not started in library updates. The categories' \"Skip updates\" option now takes effect too.\r\n* The Updates badge counts what was found since you last opened Updates, and clears when you visit.\r\n* Hidden media types are respected everywhere: Browse, Updates, History and the tracker library.\r\n* Browse remembers the Sources or Extensions page picked for each media.\r\n* Recommendation cards use the available space and no longer show HTML tags.\r\n* Fixed: opening Updates and History with orphan chapters, and an empty random entry.\r\n\r\nDownloads\r\n\r\n* Download the next 2, 3, 5 or 10 unread chapters while reading.\r\n* Download new chapters after a library update.\r\n* \"Delete download after reading\" can remove a chapter 1 to 4 back instead, and keeps bookmarked chapters.\r\n* Failed downloads wait before retrying, and follow what a server asks after a 429 or 503.\r\n* Fixed: complete downloads being held back by the series cover, and resumed archives not finishing.\r\n\r\nTracking\r\n\r\n* New on•device tracker, with its own shelf in the tracker library.\r\n* Redrawn tracking card.\r\n* Progress now reaches trackers even if you leave the screen first.\r\n\r\nExtensions\r\n\r\n* Updates are found in every repository, and the app says which one they come from. An update from another repository asks for confirmation before it is installed.\r\n* Extension WebViews are hosted for the extension server, including network and media capture.\r\n* Faster extension installs.\r\n* Repositories with empty source lists are supported.\r\n* Fixed: sources that read a setting in their headers failing to install, and video qualities lost with multiple hosters.\r\n\r\nBackup, restore and sync\r\n\r\n* Reading time and last•read dates are kept when restoring backups from other apps.\r\n* Anime is kept from backups of unrecognised forks.\r\n* Local archive favorites are included in backups.\r\n* A backup password is only requested when the password is really the problem.\r\n* Refreshing a catalog keeps your reading state, and duplicate chapters are merged safely.\r\n* Fixed: logging in to the sync server on macOS.\r\n\r\nSecurity and privacy\r\n\r\n* **Secure screen:** keep the app out of screenshots and the recent apps preview, always or only in incognito mode.\r\n* **Lock after:** ask to authenticate after 1, 2, 5 or 10 minutes away, or only when the app starts.\r\n\r\nUpdates and first launch\r\n\r\n* Onboarding starts by asking for your language.\r\n* Clearer update dialog: installed and new version, date, size, sorted notes and what happens next. You will see it from the next update onwards.\r\n* Pre•releases are now ordered correctly when checking for updates.\r\n* New open source licenses screen in About.\r\n* New Persian translation, and the missing strings translated in every language.\r\n\r\nPlatforms\r\n\r\n* **Android:** fixed a crash where all files access cannot be granted.\r\n* **Android TV:** fixed the Player settings in the anime•only layout, and the repository added on the welcome screen is filed under anime.\r\n* **iOS:** local files stay inside their folder.\r\n* **macOS:** the app icon now fits the system's icon grid.\r\n* **Windows:** sharper 256 px icon, used by the installer too, and more readable crash reports.\r\n* **Linux:** choose which browser opens external links; JPEG is read whichever libjpeg version is installed; fixed webview window crashes.\r\n\r\nStability and performance\r\n\r\n* Faster database queries and lower memory use.\r\n* The next chapter preloads on a new page rather than on every frame.\r\n* A page that lost its data now offers a way back instead of crashing.\r\n* The startup error screen says what to do when the database cannot open.\r\n* Handled errors are now recorded, and developer mode shows them with their details.\r\n\r\nContributors\r\n\r\nThanks to everyone who contributed to this release: @adobex, @aliafshany, @itsyaba, @Lukas•DS, @matsukiender•star, @MenaHere, @NBA2K1 and @Totara•thib.\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.9...v0.9.95\r\n",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.95/Mangayomi-v0.9.95-ios.ipa",
+          "size": 115450399
+        },
+        {
+          "version": "0.9.9",
+          "date": "2026-10-12T15:52:14Z",
+          "localizedDescription": "What's Changed\n* fix(extension): enable mobile code copy by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/1039\n* fix(reader): restore double•tap zoom toggle by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/1037\n* feat(player): add hold•and•slide speed selector by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/1038\n* fix(http): drop the quotes Linux wraps the saved user agent in by @matsukiender•star in https://github.com/kodjodevf/mangayomi/pull/1036\n* fix(security): show what deep links install and keep tokens out of sh… by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1041\n* chore: await dropped writes, add guard lints, localize hardcoded strings by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1042\n* refactor: move the tracker library cache from Hive to Isar by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1043\n* refactor: split large widget files and remove duplicated code by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1044\n* Try to fix chapter sorting by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/1035\n* Add a protected HLS proxy for extension playback by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/1040\n* Fix reader by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1051\n* fix(mobile): improve player controls and error handling by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/1047\n* fix(restore): improve error handling and reporting during restore ope… by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1052\n* fix(reader): pan a zoomed webtoon page without losing double tap by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1054\n* ci: run the test suite on pull requests and main by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1056\n* Use neutral icons for extension repositories by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/1045\n* Add western recommendations and trustworthy watch orders by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/1050\n* Refine portrait player controls by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/1058\n* fix: recognise \"T1\" seasons and \"Episodio\" episodes by @matsukiender•star in https://github.com/kodjodevf/mangayomi/pull/1060\n* Hide settings, that the user disabled by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/1059\n* fix(tv): make Browse overscan safe and focus reachable by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/1061\n* add useful comments to extension template by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/1057\n\n\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.8...v0.9.9",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.9/Mangayomi-v0.9.9-ios.ipa",
+          "size": 114603425
+        },
+        {
+          "version": "0.9.8",
+          "date": "2026-10-06T13:56:40Z",
+          "localizedDescription": "What's Changed\r\n* fix(tracker): improve Trakt.tv multi•season mapping, watchlist, and ratings sync by @lee•gangjin in https://github.com/kodjodevf/mangayomi/pull/1024\r\n* feat(tracker): Add backlog sections (Plan to read/Watchlist), handle AniList 429 rate limits, and prioritize Trakt series by @lee•gangjin in https://github.com/kodjodevf/mangayomi/pull/1030\r\n* fix(mihon): use the Cloudflare proxy for extension•server sources by @matsukiender•star in https://github.com/kodjodevf/mangayomi/pull/1026\r\n* fix(mihon): identify which source of an extension a call is for by @matsukiender•star in https://github.com/kodjodevf/mangayomi/pull/1027\r\n* Improve LNReader extension compatibility\r\n* fix: stale chapter page lists and add WebP decoding on Linux by @MenaHere in https://github.com/kodjodevf/mangayomi/pull/1031\r\n* fix: remember window geometry on Linux; add missing libavif to AppImage to resolve closure by @MenaHere in https://github.com/kodjodevf/mangayomi/pull/1032\r\n\r\nNew Contributors\r\n* @lee•gangjin made their first contribution in https://github.com/kodjodevf/mangayomi/pull/1024\r\n* @matsukiender•star made their first contribution in https://github.com/kodjodevf/mangayomi/pull/1026\r\n* @MenaHere made their first contribution in https://github.com/kodjodevf/mangayomi/pull/1031\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.7...v0.9.8",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.8/Mangayomi-v0.9.8-ios.ipa",
+          "size": 114518028
+        },
+        {
+          "version": "0.9.7",
+          "date": "2026-09-22T11:08:53Z",
+          "localizedDescription": "What's New\r\n\r\nReader\r\n\r\n* **Reliable Resume to Saved Position** :\r\n  * Reopening a chapter in continuous vertical reading now jumps directly and instantly to the page where you left off, even before all images have finished loading.\r\n  * Eliminated the issue where the reader would land on a neighboring page or spinner instead of the correct saved position.\r\n\r\n* **Smoother Zoomed Panning & Inertia** (1021):\r\n  * Dragging a zoomed page now follows your finger precisely using real movement delta instead of an accumulated offset, making panning far more responsive.\r\n  * Flinging a zoomed page now carries natural momentum with a longer, smoother coast animation.\r\n  * Overscrolling past the edge of a zoomed page automatically transfers the momentum to the page list scroll, allowing seamless continued scrolling without lifting your finger.\r\n\r\n* **Fixed Grey Screen in Double•Page Mode**:\r\n  * Chapter transition pages in vertical double•page reading no longer cause a crash or a blank grey screen when the spread is reached.\r\n\r\n* **Reader Bottom Bar Positioning**:\r\n  * The page slider and quick•action bar now correctly sit above the system gesture area and home indicator on all devices, preventing them from being hidden behind system UI.\r\n\r\n* **Novel Reader Performance**:\r\n  * Page swipes in paged novel mode no longer trigger a full rebuild of the reader tree, making navigation between pages considerably faster.\r\n\r\n•••\r\n\r\nFixes & Stability\r\n\r\n* Fixed infinite loading spinner when resuming a continuous vertical chapter mid•chapter.\r\n* Corrected the visible range check that was preventing the initial scroll anchor from being applied reliably.\r\n* Page image load events now correctly trigger a re•jump to the saved position if the list had not yet settled on the right page.\r\n\r\n•••\r\n\r\nContributors\r\n\r\n* @kodjodevf\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.6...v0.9.7",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.7/Mangayomi-v0.9.7-ios.ipa",
+          "size": 114301894
+        },
+        {
+          "version": "0.9.6",
+          "date": "2026-09-19T16:50:53Z",
+          "localizedDescription": "What's New\r\n\r\n📖 Reader & Manga\r\n\r\n* **Intelligent Double•Page Spreads & RTL Reading** (1018, 1008):\r\n  * Wide and landscape double•page spreads are now shown seamlessly on their own full•width screen instead of being awkwardly paired with single pages.\r\n  * Switching between single and double•page view, rotating your device, or changing reading modes no longer resets your progress back to chapter 1.\r\n  * Resuming chapters in Right•to•Left (manga) reading mode now starts in the correct direction without layout flipping.\r\n* **Instant Border Cropping & Cache Improvements**:\r\n  * Turning border crop on or off in Webtoon / continuous reading now applies instantly without re•downloading the images.\r\n  * Fixed an issue where resuming a chapter at a saved page could cause an infinite loading spinner for already cached images.\r\n* **Smoother Reading Experience**:\r\n  * Fixed page flickering and display glitches when scrolling quickly through continuous chapters.\r\n\r\n•••\r\n\r\nNovel Reader\r\n\r\n* **Scroll•Free E•Reader Paged Mode** (1019):\r\n  * Read novels like a real book with page•turning swipes and taps instead of endless vertical scrolling.\r\n  * Quickly switch between **Continuous Scroll** and **Paged Reading** directly from the novel settings sheet.\r\n* **Single & Double•Page Column Layouts** (1019):\r\n  * Added single•page and side•by•side double•page reading modes, optimized for tablets, foldable devices, and landscape screens.\r\n  * Settings sheet changes (reading mode, page mode) are now applied and previewed instantly.\r\n\r\n•••\r\n\r\nVideo Player & Anime\r\n\r\n* **Player Screen Lock (Mobile)**:\r\n  * Added a dedicated screen lock button to the mobile controls to prevent accidental touches while watching.\r\n  * When locked, all on•screen controls, touch gestures (swiping to seek, volume/brightness, double•tap jump, 2x speed hold), and the skip button are completely disabled.\r\n  * Protects against accidentally exiting the player with the back button or back gesture.\r\n  * Tap anywhere on the locked screen to display a quick•unlock button in the top•left corner.\r\n* **Cleaner Seek Indicator**:\r\n  * Simplified and streamlined the swipe•to•seek visual overlay on the player.\r\n\r\n•••\r\n\r\nFeatures & User Experience\r\n\r\n* **Smoother Category Management**:\r\n  * Reordering categories in settings is now much more responsive and intuitive using dedicated drag handles.\r\n* **Details Header Polish**:\r\n  * Improved visual layout and formatting in the manga/anime details header.\r\n\r\n•••\r\n\r\nFixes & Stability\r\n\r\n* **Reliable Background Sync**:\r\n  * Fixed occasional crashes and errors that could occur when closing screens or navigating away during library synchronization.\r\n\r\n•••\r\n\r\nLocalization\r\n\r\n* Added translations for the new player screen lock feature across all supported languages.\r\n\r\n•••\r\n\r\nContributors\r\n\r\n* @kodjodevf\r\n* @jikkun (1018, 1019)\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.5...v0.9.6",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.6/Mangayomi-v0.9.6-ios.ipa",
+          "size": 114296014
+        },
+        {
+          "version": "0.9.5",
+          "date": "2026-09-18T16:45:07Z",
+          "localizedDescription": "What's Changed\r\n\r\nReader & Novels\r\n\r\n* **Smart Double•Page Mode** (1008):\r\n  * Automatically switch to double•page view based on screen orientation (landscape/portrait).\r\n  * Chapter transition pages now remain isolated for a natural, seamless reading experience.\r\n* **Complete Novel Reader Overhaul** (1014):\r\n  * Added double•page reading mode support for novels.\r\n  * Added a **Keep screen on** toggle to prevent the display from turning off while reading (1014).\r\n  * Added smooth auto•scroll with fine•tuned speed controls.\r\n  * Redesigned Novel bottom bar and settings sheets: more compact, with quick font•size adjustments.\r\n  * Centralized all novel settings under **More > Settings > Novel Reader** (1014).\r\n* **Smooth Webtoon Scrolling**:\r\n  * Much smoother continuous scrolling without stutter or layout jumps.\r\n  * Fluid auto•scroll that reacts instantly to touch and drag gestures.\r\n* **Reliable Page Error Recovery**:\r\n  * The **Retry** button is now immediately clickable with no menu overlay interference.\r\n  * Added a manual **Refresh** button in the reader top bar to re•fetch fresh pages from the source.\r\n* **Dedicated Page Cache**:\r\n  * Redesigned chapter caching system (100 MB disk limit with automatic cleanup of older files) to save storage and speed up loading times.\r\n\r\n•••\r\n\r\n Features & User Experience\r\n\r\n* **Quick Resume from History** (1005):\r\n  * Double•tap or double•click the **History** icon in the navigation bar to instantly jump straight back into your latest read chapter or watched episode (filtered by Manga, Anime, or Novel).\r\n* **One•Tap Global Search**:\r\n  * Tap any title in the entry details header to immediately search for it across all extensions (long•press continues to copy to clipboard).\r\n  * Warns you before adding an entry that is already in your library.\r\n* **Customizable Chapter Swipe Actions** (1005):\r\n  * Configure left and right swipe gestures for chapters in Reader settings (Mark as Read/Unread, Bookmark, Download, or Disable).\r\n* **Mass Migration from Library** (1005):\r\n  * Added a dedicated shortcut button in the multi•select bottom action bar to quickly migrate multiple selected entries at once.\r\n* **Automatic Sync** (1012):\r\n  * Added background auto•sync support and improved sync preference handling.\r\n\r\n•••\r\n\r\nVideo Player & Desktop\r\n\r\n* **Desktop Controls & Performance** (1015):\r\n  * Eliminated stutter caused by mouse hover on the player controls.\r\n  * Added a setting to toggle hardware acceleration on Windows.\r\n* **Audio & Subtitle Tracks**:\r\n  * Better track synchronization, duplicate removal, and cleaner track labels.\r\n\r\n•••\r\n\r\n Localization\r\n\r\n* Fully updated and completed translations across **17 languages** (French, German, Spanish, Italian, Portuguese, Russian, Chinese, Japanese, Korean, Arabic, and more).\r\n\r\n•••\r\n\r\n Fixes & Stability\r\n\r\n* Fixed visual layout overflow issues in settings sheets and bottom bars (1014).\r\n* Improved error handling and reliability for Kitsu discovery (1011).\r\n* File picker improvements and stability updates (1010).\r\n\r\n•••\r\n\r\n Contributors\r\n\r\n* @kodjodevf \r\n* @NBA2K1 (1010, 1011)\r\n* @not•akari\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.4...v0.9.5",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.5/Mangayomi-v0.9.5-ios.ipa",
+          "size": 114289495
+        },
+        {
+          "version": "0.9.4",
+          "date": "2026-09-15T09:17:03Z",
+          "localizedDescription": "What's Changed\n* Fix double/int cast crash when syncing settings by @not•akari in https://github.com/kodjodevf/mangayomi/pull/1009\n\n\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.3...v0.9.4",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.4/Mangayomi-v0.9.4-ios.ipa",
+          "size": 114238780
+        },
+        {
+          "version": "0.9.3",
+          "date": "2026-09-14T13:37:32Z",
+          "localizedDescription": "What's Changed\n* feat: refresh the library on a schedule by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/975\n* fix(player): persist completed episodes before navigation by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/979\n* fix(downloads): preserve queue and select the next unread chapters by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/978\n* Fixes memory and bugs where it would lag over time by @not•akari in https://github.com/kodjodevf/mangayomi/pull/977\n* fix: keep Discord chapter presence current by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/981\n* fix: decode current VOE video payloads by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/982\n* fix(restore): preserve Kotatsu category assignments by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/983\n* fix(player): retire native video surfaces safely by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/984\n* fix(download): harden workers and HLS recovery by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/985\n* fix(reader): sort local pages naturally by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/986\n* fix(library): keep read titles last in unread sort by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/988\n* fix(reader): make bulk read actions uniform by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/989\n* fix(player): preserve shortcuts when controls hide by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/990\n* fix(linux): fall back when Documents lookup fails by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/994\n* Rework API Sync Server by @not•akari in https://github.com/kodjodevf/mangayomi/pull/976\n* feat: redesign anime player by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/980\n* Add Korean translation by @jang•geon in https://github.com/kodjodevf/mangayomi/pull/1000\n* feat(l10n): complete Korean translation by @Abdellox in https://github.com/kodjodevf/mangayomi/pull/1004\n* fix(player): preserve local file URIs by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/987\n* fix(player): fall back from unsupported audio tracks by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/991\n* fix(repositories): await extension repository writes by @1Selxo in https://github.com/kodjodevf/mangayomi/pull/993\n\nNew Contributors\n* @1Selxo made their first contribution in https://github.com/kodjodevf/mangayomi/pull/979\n* @jang•geon made their first contribution in https://github.com/kodjodevf/mangayomi/pull/1000\n* @Abdellox made their first contribution in https://github.com/kodjodevf/mangayomi/pull/1004\n\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.2...v0.9.3",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.3/Mangayomi-v0.9.3-ios.ipa",
+          "size": 114239272
+        },
+        {
+          "version": "0.9.2",
+          "date": "2026-09-03T13:58:24Z",
+          "localizedDescription": "What's Changed\r\n* Add assets to constant file by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/968\r\n* fix: triage error reports and resolve reported crashes by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/970\r\n* feat(experimental): add support for Aidoku extensions by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/969\r\n* Optimize local image•folder pages and image handling by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/973\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.1...v0.9.2",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.2/Mangayomi-v0.9.2-ios.ipa",
+          "size": 114010180
+        },
+        {
+          "version": "0.9.1",
+          "date": "2026-09-01T12:09:54Z",
+          "localizedDescription": "What's Changed\r\n* Fix cache collision via chapter hash in filename by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/967\r\n* fix(mihon•service): update genre parsing to handle string input\r\n* refactor(crash•report): remove crash report banner functionality on launch\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.9.0...v0.9.1",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.1/Mangayomi-v0.9.1-ios.ipa",
+          "size": 109840449
+        },
+        {
+          "version": "0.9.0",
+          "date": "2026-08-30T11:55:05Z",
+          "localizedDescription": "What's Changed\r\n* fix: say when a JS source fails to load instead of showing it as empty by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/921\r\n* feat: add RAR/CBZ archive extraction functionality\r\n* fix: restore bundled TLS roots so Android stops panicking on HTTPS by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/920\r\n* fix: track anime on Simkl as anime, not as a TV show by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/932\r\n* Use correct image extensions by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/926\r\n* fix: stop the library disposing a TabController the tabs still paint from by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/930\r\n* fix: say why AniList refused, stop asking, and fall back where we can by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/911\r\n* fix: only file things that belong in the tracker by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/919\r\n* fix: stop using the player after the reader has left it by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/931\r\n* feat: a live memory readout, so the TV questions can be measured by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/929\r\n* feat: TV is only asked for source and nothing else on the welcome screen cus anime only gate now by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/938\r\n* feat: show what a title is related to, and open it in your sources by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/939\r\n* feat: show which account a tracker is signed in to, and fix the id sent as a name by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/940\r\n* perf(tv): show only the tab the television is on by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/941\r\n* fix: say why a global search had nothing to search by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/943\r\n* fix: raise the two things sitting under a minimum by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/945\r\n* refactor: one definition for the alpha ladder by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/946\r\n* fix: pure black dark mode was not pure, and not black by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/947\r\n* refactor: the chapter dialog follows the theme by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/948\r\n* fix: a season is part of which chapter a chapter is by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/950\r\n* fix: stop telling Linux to use a resolver it does not have by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/952\r\n* Add DbWriteQueue + repository layer, migrate all from raws DB logics into Repositories Logic  by @not•akari in https://github.com/kodjodevf/mangayomi/pull/954\r\n* refactor: one row of pills on the detail page, not a column of buttons by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/942\r\n* fix: the novel reader's controller is gone by the time dispose needs it by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/955\r\n* feat: catch the crashes Dart cannot see by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/913\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.9...v0.9.0",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.0/Mangayomi-v0.9.0-ios.ipa",
+          "size": 109850240
+        },
+        {
+          "version": "0.8.9",
+          "date": "2026-08-24T12:56:49Z",
+          "localizedDescription": "What's Changed\r\n* Fix migration screen row overflow by @not•akari in https://github.com/kodjodevf/mangayomi/pull/884\r\n* Fix History screen scroll lag by @not•akari in https://github.com/kodjodevf/mangayomi/pull/885\r\n* Fix Updates and chapter list scroll lag by @not•akari in https://github.com/kodjodevf/mangayomi/pull/886\r\n* Fix warning by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/887\r\n* New feature: backup encryption by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/888\r\n* fix: read downloaded chapters from disk instead of the source by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/889\r\n* Fix chapter sort incorrectly and Added Missing Chapter Header by @not•akari in https://github.com/kodjodevf/mangayomi/pull/890\r\n* Fix overflow in global search result cards by @not•akari in https://github.com/kodjodevf/mangayomi/pull/891\r\n* Add live connection status to Sync screen, redesign layout by @not•akari in https://github.com/kodjodevf/mangayomi/pull/892\r\n* Fixed reader where it launch and causing blank screen by @not•akari in https://github.com/kodjodevf/mangayomi/pull/893\r\n* Fix Isar nested•transaction crash after backup restore and settings sync by @not•akari in https://github.com/kodjodevf/mangayomi/pull/894\r\n* Fix blank reader screen on chapter change by @not•akari in https://github.com/kodjodevf/mangayomi/pull/895\r\n* Surface the real error when an image fails to load by @not•akari in https://github.com/kodjodevf/mangayomi/pull/896\r\n* Fix overflow in tracker library section screen by @not•akari in https://github.com/kodjodevf/mangayomi/pull/897\r\n* Fix migration screen lag by @not•akari in https://github.com/kodjodevf/mangayomi/pull/898\r\n* fix: stop a running update from the updates screen, and a grey box in its list by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/900\r\n* fix: stop dropping decimal chapters and mismatching them on migration (812) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/899\r\n* feat: a first run for a fresh install by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/901\r\n* fix: stop settings writes putting back what changed in the meantime by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/904\r\n* Cloudflare Issue Fixed by @not•akari in https://github.com/kodjodevf/mangayomi/pull/910\r\n* Push restored data to sync server after a restore, guarding against r… by @not•akari in https://github.com/kodjodevf/mangayomi/pull/905\r\n* Add dyslexia•friendly font options for novel reader text by @not•akari in https://github.com/kodjodevf/mangayomi/pull/908\r\n* Use correct file extension for images by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/909\r\n* Fix source•installed detection and add mangayomi•backup merge parity by @not•akari in https://github.com/kodjodevf/mangayomi/pull/907\r\n* fix: stop share throwing on Linux, and give it something useful to do by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/903\r\n* feat: keep the errors the app catches, and offer to report them by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/906\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.8...v0.8.9",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.9/Mangayomi-v0.8.9-ios.ipa",
+          "size": 108580643
+        },
+        {
+          "version": "0.8.8",
+          "date": "2026-08-20T20:10:05Z",
+          "localizedDescription": "What's Changed\r\n* Fix extension list row overflow with NSFW badge + repo name by @not•akari in https://github.com/kodjodevf/mangayomi/pull/883\r\n* fix(download): restore downloads to downloads folder instead of local library\r\n* fix 878\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.7...v0.8.8",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.8/Mangayomi-v0.8.8-ios.ipa",
+          "size": 108136104
+        },
+        {
+          "version": "0.8.7",
+          "date": "2026-08-20T12:15:14Z",
+          "localizedDescription": "What's Changed\r\n* Db restore improvements by @not•akari in https://github.com/kodjodevf/mangayomi/pull/880\r\n* fix libjpeg.so.8 Linux fail\r\n* fix Mihon extensions fail on Android\r\n* Fix Isar async write transaction Exception by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/882\r\n\r\nNew Contributors\r\n* @not•akari made their first contribution in https://github.com/kodjodevf/mangayomi/pull/880\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.6...v0.8.7",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.7/Mangayomi-v0.8.7-ios.ipa",
+          "size": 108103427
+        },
+        {
+          "version": "0.8.6",
+          "date": "2026-08-18T11:51:24Z",
+          "localizedDescription": "What's Changed\r\n* fixed flickering when switching to another page by @Schnitzel5 in https://github.com/kodjodevf/mangayomi/pull/872\r\n* added toggle to auto start Zero by @Schnitzel5 in https://github.com/kodjodevf/mangayomi/pull/871\r\n* perf: stop the grouped list re•sorting on every rebuild by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/874\r\n* support render for AVIF images on iOS <16 by @Schnitzel5 in https://github.com/kodjodevf/mangayomi/pull/875\r\n* Continuous‑mode eviction fixes + O(1) evicted‑chapter checks by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/876\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.5...v0.8.6",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.6/Mangayomi-v0.8.6-ios.ipa",
+          "size": 108058802
+        },
+        {
+          "version": "0.8.5",
+          "date": "2026-08-15T21:07:58Z",
+          "localizedDescription": "What's Changed\r\n* hide warning when no mihon extension is installed by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/845\r\n* fix Restoring Backup deletes all manga library entries 848 \r\n* some optimizations\r\n* remove orphaned obsolete extensions from list by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/847\r\n* correct package names for rpm based distros by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/844\r\n* Add AVIF support to Linux by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/849\r\n* Re add isNsfw by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/850\r\n* hide warning when no mihon extension is installed pt.2 by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/851\r\n* Better performance in code editor by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/852\r\n* fix: show a real error state when startup fails by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/853\r\n* feat: real error states, loading skeletons, and TV•ready recommendations and watch order by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/859\r\n* fix: make the TV layout testable and stop the scaled UI clipping on desktop by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/860\r\n* use different JVM for iOS by @Schnitzel5 in https://github.com/kodjodevf/mangayomi/pull/861\r\n* feat(ios): adopt the UIScene lifecycle by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/862\r\n* Add Edit Metadata button to local extensions by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/863\r\n* feat(ios): dark and tinted app icon variants by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/865\r\n* fix: watch order timeline and global search results by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/864\r\n* fix: guard the native assets hook before reading code config by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/866\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.4...v0.8.5",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.5/Mangayomi-v0.8.5-ios.ipa",
+          "size": 105131696
+        },
+        {
+          "version": "0.8.4",
+          "date": "2026-08-12T16:06:02Z",
+          "localizedDescription": "What's Changed\r\n* enhance Android image decoding performance by pre•decoding full RGBA and optimizing tile extraction; adjust cache size and implement batch rebuild for tile rendering\r\n* fix libjpg/libpng not linked (linux)\r\n* Revert e0bac9210db2f6d8e6133937e31c3a1460a80cb9 by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/842\r\n* ci: disable Jetifier (app is fully AndroidX) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/841\r\n* Clean up reader_view code duplication and add comments to functions by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/840\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.3...v0.8.4",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.4/Mangayomi-v0.8.4-ios.ipa",
+          "size": 47770028
+        },
+        {
+          "version": "0.8.3",
+          "date": "2026-08-11T13:32:24Z",
+          "localizedDescription": "What's Changed\r\n* Add support for repo url that end with .pb\r\n* A few optimizations\r\n* Fix library UI jank + related header/user•agent cleanup by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/835\r\n* Remove Dead Code by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/836\r\n* Revert ChapterCount badge style by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/837\r\n* include notes in extension by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/839\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.2...v0.8.3",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.3/Mangayomi-v0.8.3-ios.ipa",
+          "size": 47763602
+        },
+        {
+          "version": "0.8.2",
+          "date": "2026-08-03T12:06:24Z",
+          "localizedDescription": "What's Changed\r\n* fix 832: mangayomi consumes 100% cpu while fetching every font from google fonts\r\n* fix 814 This image couldn't be loaded on desktop\r\n* feat: rebuild recommendations and watch order on AniList by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/825\r\n* perf: fix v8.0 Android jank (Skia renderer + cover thumbnail resampling) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/830\r\n* Streamline mpv config extraction by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/833\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.1...v0.8.2",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.2/Mangayomi-v0.8.2-ios.ipa",
+          "size": 47729645
+        },
+        {
+          "version": "0.8.1",
+          "date": "2026-07-31T15:58:46Z",
+          "localizedDescription": "What's Changed\r\n* feat: custom network endpoints (DoH + proxy) and CI checks by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/816\r\n* fix 814 [This image couldn't be loaded on desktop]\r\n* fix bugs and optimize reader\r\n* feat: consolidate library, browse, player and download features by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/815\r\n* Fix tracker date/status sync bugs by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/826\r\n* Mark chapters as read when reached via scroll•through transition by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/827\r\n* feat(downloads): stall/truncation/resume fixes + concurrency and rate controls (621) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/824\r\n* fix: offline novel reading, episode duplication on update, tracker sheet padding by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/818\r\n* feat(library): let a running library update be stopped by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/819\r\n* feat(android•tv): adaptable UI scale + remote focus fixes by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/821\r\n* Add filter•by•source to library settings by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/828\r\n* fix(player): stop the mobile controls hiding instantly on tap by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/829\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.8.0...v0.8.1\r\n",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.1/Mangayomi-v0.8.1-ios.ipa",
+          "size": 47764550
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-07-24T09:52:20Z",
+          "localizedDescription": "What's Changed\r\n* Better manga reader by @kodjodevf  \r\n* Fix bug \"lastPageRead\" not saving by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/751\r\n* Fix bug: update tracker with latest selected chapter  by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/756\r\n* fix(linux): desktop fixes • libmpv2 deb dependency (700) and WebView teardown crash (752) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/800\r\n* fix: missing•source robustness • null source/lang crash (708) and orphaned sources on repo delete by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/801\r\n* feat(reader): global \"Show page number\" toggle in Reader settings (790) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/794\r\n* feat(updates): surface library•update failures • persistent screen and dismissible dialog (623) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/803\r\n* fix(browse): respect Show NSFW in the migration destination picker and the source filter (806) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/807\r\n* feat: add AES•GCM decryption to the extension bridge (732) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/760\r\n* fix(android): don't force all•files•access prompt at launch (740) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/764\r\n* feat: select which entries to migrate (per source) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/780\r\n* fix(downloads): fail loudly instead of hanging when a download can't start by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/789\r\n* feat(android•tv): Android TV support with d•pad UI, TV home and player (729) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/799\r\n* feat(android•tv): packaging • leanback manifest/banner and dedicated TV build (729, 178) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/802\r\n* feat(android•tv): TV UI • d•pad focus model, home•style pills, centred menus (729) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/813\r\n\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.7.80...v0.8.0",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.8.0/Mangayomi-v0.8.0-ios.ipa",
+          "size": 47726662
+        },
+        {
+          "version": "0.7.80",
+          "date": "2026-06-07T17:17:02Z",
+          "localizedDescription": "What's Changed\r\n* Add startup error screen by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/731\r\n* Refactor evaluateJavascriptViaWebviewto use HTTP post request and remove deprecated method\r\n* fix(m3u8): add missing / separator in segment and key URI construction by @Mallyd11 in https://github.com/kodjodevf/mangayomi/pull/735\r\n* Fix: reader no longer jumps to duplicate scanlator chapters by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/738\r\n* Recognize \"S\" as a season prefix by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/741\r\n* fix bug by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/742\r\n* chore: update dependencies by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/743\r\n* reset the selection state when going back to the library by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/745\r\n* Fix Flutter Framework Warning by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/744\r\n* fix: delete downloaded chapters from detail view & fix library dialog bugs by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/746\r\n* Remove unnecessary outer Consumer wrapper by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/747\r\n\r\nNew Contributors\r\n* @Mallyd11 made their first contribution in https://github.com/kodjodevf/mangayomi/pull/735\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.7.75...v0.7.80",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.7.80/Mangayomi-v0.7.80-ios.ipa",
+          "size": 47981955
+        },
+        {
+          "version": "0.7.75",
+          "date": "2026-05-11T08:58:54Z",
+          "localizedDescription": "What's Changed\r\n* Improve _handlePageNavigation() by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/717\r\n* Fix android app crash with certain Mihon extensions\r\n* Fix downloadedChapterIdsProvider by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/720\r\n* Fix null pointer exception by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/722\r\n* Improve updates by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/721\r\n* fix(downloads): unstall anime downloads on URLs with query strings + 206 responses by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/724\r\n* perf(statistics): aggregate inside Isar to fix 543 crash on large libraries by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/726\r\n* perf(images): cap decoded image cache by platform (refs 609) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/727\r\n* Make Code More Readable by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/719\r\n* New file to reduce code duplication by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/723\r\n* perf(library): decode covers at thumbnail resolution to cut image•cache RAM (refs 609) by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/728\r\n* fix(macos): host libmdbx DB under Application Support to avoid TCC EACCES on launch by @mrandhawa14 in https://github.com/kodjodevf/mangayomi/pull/725\r\n\r\nNew Contributors\r\n* @mrandhawa14 made their first contribution in https://github.com/kodjodevf/mangayomi/pull/724\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.7.70...v0.7.75",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.7.75/Mangayomi-v0.7.75-ios.ipa",
+          "size": 47937763
+        },
+        {
+          "version": "0.7.70",
+          "date": "2026-04-30T12:59:55Z",
+          "localizedDescription": "What's Changed\r\n* Fix RenderFlex/RenderBox layout exceptions in ChapterTransitionPage on horizontal reading modes by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/710\r\n* Only init discordRPC when not in debugMode by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/711\r\n* Fix AppLogger Exception by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/712\r\n* Reorder code by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/713\r\n* New Setting: Mark duplicate chapter as read by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/715\r\n* Rewrite chapter update & sorting; Preserve read state & improve ChapterRecognition & adapt EndOfMangaCard to reading mode & Clean Code by @NBA2K1 in https://github.com/kodjodevf/mangayomi/pull/714\r\n* Refactor page navigation handling in reader view by @5y3b in https://github.com/kodjodevf/mangayomi/pull/716\r\n\r\nNew Contributors\r\n* @5y3b made their first contribution in https://github.com/kodjodevf/mangayomi/pull/716\r\n\r\n**Full Changelog**: https://github.com/kodjodevf/mangayomi/compare/v0.7.60...v0.7.70",
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.7.70/Mangayomi-v0.7.70-ios.ipa",
+          "size": 47935133
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.security.application-groups"
+          },
+          {
+            "name": "com.apple.developer.associated-domains"
+          },
+          {
+            "name": "keychain-access-groups"
+          },
+          {
+            "name": "aps-environment"
+          }
+        ],
+        "privacy": []
+      }
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.5.2 - 23 Feb",
+      "identifier": "release-0.5.2",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-02-23T16:08:37Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.5.2"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.0 - 02 Apr",
+      "identifier": "release-0.6.0",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-04-02T13:40:06Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.0"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.1 - 30 May",
+      "identifier": "release-0.6.1",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-05-30T16:44:51Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.1"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.2 - 02 Jun",
+      "identifier": "release-0.6.2",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-06-02T11:47:44Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.2"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.25 - 05 Jun",
+      "identifier": "release-0.6.25",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-06-05T14:39:03Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.25"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.3 - 09 Jul",
+      "identifier": "release-0.6.3",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-07-09T14:01:54Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.3"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.35 - 05 Aug",
+      "identifier": "release-0.6.35",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-08-05T14:52:24Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.35"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.5 - 29 Aug",
+      "identifier": "release-0.6.5",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-08-29T15:38:32Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.5"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.60 - 09 Nov",
+      "identifier": "release-0.6.60",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-11-09T01:02:44Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.60"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.65 - 11 Nov",
+      "identifier": "release-0.6.65",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-11-11T14:39:53Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.65"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.70 - 12 Nov",
+      "identifier": "release-0.6.70",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-11-12T16:11:51Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.70"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.75 - 28 Nov",
+      "identifier": "release-0.6.75",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-11-28T15:29:16Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.75"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.80 - 29 Nov",
+      "identifier": "release-0.6.80",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-11-29T17:29:34Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.80"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.85 - 10 Dec",
+      "identifier": "release-0.6.85",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-12-10T13:16:58Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.85"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.6.90 - 23 Dec",
+      "identifier": "release-0.6.90",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2025-12-23T18:21:22Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.6.90"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.0 - 09 Jan",
+      "identifier": "release-0.7.0",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-01-09T10:56:42Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.0"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.1 - 02 Feb",
+      "identifier": "release-0.7.1",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-02-02T11:49:10Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.1"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.2 - 05 Mar",
+      "identifier": "release-0.7.2",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-03-05T15:55:28Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.2"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.3 - 23 Mar",
+      "identifier": "release-0.7.3",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-03-23T14:34:39Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.3"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.4 - 07 Apr",
+      "identifier": "release-0.7.4",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-04-07T15:10:10Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.4"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.45 - 08 Apr",
+      "identifier": "release-0.7.45",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-04-08T08:57:34Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.45"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.50 - 14 Apr",
+      "identifier": "release-0.7.50",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-04-14T16:43:29Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.50"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.55 - 15 Apr",
+      "identifier": "release-0.7.55",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-04-15T13:10:17Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.55"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.60 - 21 Apr",
+      "identifier": "release-0.7.60",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-04-21T16:05:48Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.60"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.70 - 30 Apr",
+      "identifier": "release-0.7.70",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-04-30T12:59:55Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.70"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.75 - 11 May",
+      "identifier": "release-0.7.75",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-05-11T08:58:54Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.75"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.7.80 - 07 Jun",
+      "identifier": "release-0.7.80",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-06-07T17:17:02Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.7.80"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.8.0 - 24 Jul",
+      "identifier": "release-0.8.0",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-07-24T09:52:20Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.8.0"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.8.1 - 31 Jul",
+      "identifier": "release-0.8.1",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-07-31T15:58:46Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.8.1"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.8.2 - 03 Aug",
+      "identifier": "release-0.8.2",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-08-03T12:06:24Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.8.2"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.8.4 - 12 Aug",
+      "identifier": "release-0.8.4",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-08-12T16:06:02Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.8.4"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.8.5 - 15 Aug",
+      "identifier": "release-0.8.5",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-08-15T21:07:58Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.8.5"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.8.6 - 18 Aug",
+      "identifier": "release-0.8.6",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-08-18T11:51:24Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.8.6"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.8.7 - 20 Aug",
+      "identifier": "release-0.8.7",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-08-20T12:15:14Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.8.7"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.8.8 - 20 Aug",
+      "identifier": "release-0.8.8",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-08-20T20:10:05Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.8.8"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.8.9 - 24 Aug",
+      "identifier": "release-0.8.9",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-08-24T12:56:49Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.8.9"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.0 - 30 Aug",
+      "identifier": "release-0.9.0",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-08-30T11:55:05Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.0"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.1 - 01 Sep",
+      "identifier": "release-0.9.1",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-09-01T12:09:54Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.1"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.2 - 03 Sep",
+      "identifier": "release-0.9.2",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-09-03T13:58:24Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.2"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.3 - 14 Sep",
+      "identifier": "release-0.9.3",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-09-14T13:37:32Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.3"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.4 - 15 Sep",
+      "identifier": "release-0.9.4",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-09-15T09:17:03Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.4"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.5 - 18 Sep",
+      "identifier": "release-0.9.5",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-09-18T16:45:07Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.5"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.6 - 19 Sep",
+      "identifier": "release-0.9.6",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-09-19T16:50:53Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.6"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.7 - 22 Sep",
+      "identifier": "release-0.9.7",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-09-22T11:08:53Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.7"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.8 - 06 Oct",
+      "identifier": "release-0.9.8",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-10-06T13:56:40Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.8"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.9 - 12 Oct",
+      "identifier": "release-0.9.9",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-10-12T15:52:14Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.9"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.95 - 01 Nov",
+      "identifier": "release-0.9.95",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-11-01T15:17:25Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.95"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.96 - 14 Nov",
+      "identifier": "release-0.9.96",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-11-14T17:16:59Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.96"
+    },
+    {
+      "appID": "com.kodjodevf.mangayomi",
+      "title": "0.9.97 - 20 Nov",
+      "identifier": "release-0.9.97",
+      "caption": "Update for Mangayomi now available!",
+      "date": "2026-11-20T16:02:26Z",
+      "tintColor": "EF4444",
+      "imageURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/refs/heads/main/repo/images/news/update_default.webp",
+      "notify": true,
+      "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.97"
+    }
+  ]
+}
